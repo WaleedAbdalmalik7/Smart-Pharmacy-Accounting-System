@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\helpers\\htmlgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\helpers\\htmlgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|c:\\users\\waleedabdalmalik\\desktop\\graduationproject\\python_tutorial\\fastapi_jwt_auth\\pharmacyfrontend\\pharmacyfrontend\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\pharmacyfrontend\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EA3D5465-B396-4A51-A280-13C095F93F9D}|PharmacyFrontend\\PharmacyFrontend.csproj|solutionrelative:pharmacyfrontend\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StockForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\StockForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\StockForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\StockForm.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\StockForm.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAwwBwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:54:58.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UIHelper.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Helpers\\UIHelper.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Helpers\\UIHelper.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Helpers\\UIHelper.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Helpers\\UIHelper.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T12:32:33.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HtmlGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Helpers\\HtmlGenerator.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Helpers\\HtmlGenerator.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Helpers\\HtmlGenerator.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Helpers\\HtmlGenerator.cs",
+              "ViewState": "AgIAAHoCAAAAAAAAAAAwwJECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:59:55.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Services\\ApiService.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Services\\ApiService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:12:31.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ForecastForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ForecastForm.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\ForecastForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:11:39.334Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForecastForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\ForecastForm.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAwwL8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:57:52.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EDAForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\EDAForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\EDAForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\EDAForm.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\EDAForm.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:58:15.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\StockForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\StockForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\StockForm.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\StockForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:06:13.763Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MarketAnalysisForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAswJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:14:47.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MarketAnalysisForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\MarketAnalysisForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MarketAnalysisForm.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\MarketAnalysisForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:26:14.113Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:57:41.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\MainDashboard.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\MainDashboard.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\MainDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T10:38:02.334Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExpiryForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:58:48.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExpiryForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\ExpiryForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\ExpiryForm.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\ExpiryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T21:07:27.405Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EDAForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\EDAForm.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Forms\\EDAForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Forms\\EDAForm.cs [Design]",
+              "RelativeToolTip": "PharmacyFrontend\\Forms\\EDAForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:11:41.327Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Program.cs",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\Program.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\Program.cs",
+              "RelativeToolTip": "PharmacyFrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:45:55.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\packages.config",
+              "RelativeDocumentMoniker": "PharmacyFrontend\\packages.config",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\GraduationProject\\python_tutorial\\fastapi_jwt_auth\\PharmacyFrontend\\PharmacyFrontend\\packages.config",
+              "RelativeToolTip": "PharmacyFrontend\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-24T19:33:10.055Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

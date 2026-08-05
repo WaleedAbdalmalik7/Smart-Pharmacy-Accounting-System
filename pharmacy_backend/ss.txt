@@ -1,0 +1,1149 @@
+# 1. التنبؤ بمبيعات دواء محدد (Prophet)
+GET /forecast/sales/{item_id}?days=30
+# يتنبأ بمبيعات دواء معين للـ 30 يوم القادمة
+
+# 2. التنبؤ بالطلب حسب الفئة الدوائية
+GET /forecast/category-demand/{category_id}?days=30
+# يتنبأ بمبيعات فئة دوائية كاملة (مثل أدوية السكري)
+
+# 3. التنبؤ بنفاد المخزون (Hybrid AI)
+GET /analytics/dashboard?threshold_days=30
+# يتنبأ بأيام نفاد المخزون لكل صنف + توصيات الطلب
+
+# 4. التنبؤ بمخاطر العملاء الائتمانية
+GET /analytics/customer-credit-analysis
+# يتنبأ باحتمالية عدم سداد العميل (0-100%)
+
+# 5. التنبؤ بالخسائر المالية
+GET /analytics/financial-loss?months_ahead=6
+# يحسب الخسارة المتوقعة من الأدوية المنتهية الصلاحية
+┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
+│   جلب البيانات   │────▶│   تدريب النماذج   │────▶│   التنبؤ والتحليل │
+│   من SQL Server  │     │  (Prophet/XGBoost)│     │   + التوصيات    │
+└─────────────────┘     └──────────────────┘     └─────────────────┘
+         │                                               │
+         ▼                                               ▼
+┌─────────────────┐                           ┌─────────────────┐
+│  المبيعات اليومية │                           │  تنبيه المستخدم  │
+│  مخزون الأدوية   │                           │  لوحة التحكم    │
+│  بيانات العملاء  │                           │  التقارير      │
+└─────────────────┘                           └─────────────────┘
+
+| النموذج           | الاستخدام                | المكتبة          |
+| ----------------- | ------------------------ | ---------------- |
+| **Prophet**       | التنبؤ بالمبيعات الزمنية | Facebook Prophet |
+| **LightGBM**      | التنبؤ بنفاد المخزون     | LightGBM         |
+| **XGBoost**       | تصنيف مخاطر العملاء      | XGBoost          |
+| **Random Forest** | التنبؤ بالطلب اليومي     | Scikit-learn     |
+| **Monte Carlo**   | محاكاة الخسائر المالية   | NumPy            |
+pharmacy_backend/
+├── main.py                    # نقطة الدخول الرئيسية
+├── config.py                  # الإعدادات والثوابت
+├── database.py                # بوابة الوصول للبيانات
+│
+├── connection/
+│   └── db_connection.py       # الاتصال بقاعدة البيانات
+│
+├── endpoints/                 # نقاط API (Routes)
+│   ├── alert_endpoints.py
+│   ├── analytics_endpoints.py
+│   ├── eda_endpoints.py
+│   ├── forecast_endpoints.py
+│   ├── items_endpoints.py
+│   └── stockout_endpoints.py
+│
+├── repositories/              # استعلامات قاعدة البيانات
+│   ├── category_repository.py
+│   ├── customer_repository.py
+│   ├── inventory_repository.py
+│   ├── ml_repository.py
+│   └── sales_repository.py
+│
+├── services/                  # المنطق التجاري والذكاء الاصطناعي
+│   ├── advanced_loss_service.py
+│   ├── eda_service.py
+│   ├── hybrid_stockout_service.py
+│   ├── ml_service.py
+│   ├── sales_forecast.py
+│   ├── simple_alerts.py
+│   │
+│   ├── forecast/
+│   │   └── prophet_service.py
+│   │
+│   └── ml/
+│       ├── credit_engine.py
+│       └── demand_engine.py
+│
+└── utils/                     # أدوات مساعدة
+    ├── forecast_utils.py
+    ├── model_persistence.py
+    └── stockout_utils.py
+
+    # الغرض: تخزين جميع الإعدادات والثوابت في مكان واحد
+
+DB_SERVER = os.getenv("DB_SERVER")      # خادم قاعدة البيانات
+DB_NAME = os.getenv("DB_NAME")          # اسم قاعدة البيانات
+CACHE_EXPIRY_MINUTES = 60               # مدة صلاحية الذاكرة المؤقتة
+PROPHET_INTERVAL_WIDTH = 0.85           # مستوى الثقة للتنبؤات (85%)
+PROPHET_CHANGEPOINT_PRIOR_SCALE = 0.05  # حساسية النموذج للتغيرات
+# الغرض: إنشاء محرك الاتصال بـ SQL Server
+
+engine = create_engine(conn_str, 
+                      poolclass=QueuePool,  # تجمع الاتصالات
+                      pool_size=5,            # 5 اتصالات دائمة
+                      max_overflow=10)        # 10 اتصالات إضافية في الذروة
+# الغرض: توفير واجهة موحدة للوصول لجميع البيانات
+
+class SimpleDB:
+    # يجمع جميع دوال الـ Repositories في كلاس واحد
+    def get_substitutes(self, item_id): ...
+    def get_global_top_items(self, limit): ...
+    def get_customer_credit_analysis_ml(self, ml_engine): ...
+# الغرض: جلب بيانات المبيعات بأشكال مختلفة
+
+def get_daily_sales(item_id, days=365)        # مبيعات يومية لدواء محدد
+def get_top_items(limit=50)                    # الأصناف الأكثر مبيعاً
+def get_global_top_items(limit=10)             # الأكثر مبيعاً عالمياً (مرجح)
+def get_overall_sales_analysis(days)           # تحليل المبيعات العامة
+# لرسم بياني للمبيعات اليومية
+df = get_daily_sales(item_id=105, days=90)
+
+# الغرض: إدارة بيانات المخزون والصلاحية
+
+def get_current_stock()                        # المخزون الحالي لكل صنف
+def get_expiry_items(days_threshold=30)      # الأدوية المنتهية خلال 30 يوم
+def get_all_drugs()                            # قائمة جميع الأدوية
+def get_substitutes(item_id)                   # البدائل المتاحة لدواء
+# تنبيهات انتهاء الصلاحية
+expiring_soon = get_expiry_items(days_threshold=7)
+# تنبيهات انتهاء الصلاحية
+expiring_soon = get_expiry_items(days_threshold=7)
+# الغرض: تحليل المبيعات حسب الفئة الدوائية
+
+def get_category_daily_sales(category_id, days=180)  # مبيعات فئة محددة
+def get_all_categories()                              # قائمة الفئات
+def get_category_market_analysis()                    # تحليل السوق حسب الفئة
+# الغرض: تحليل مخاطر العملاء الائتمانية
+
+def get_customer_credit_analysis_ml(ml_engine):
+    # 1. جلب 10 مؤشرات مالية لكل عميل
+    # 2. تمريرها لنموذج الذكاء الاصطناعي
+    # 3. إرجاع درجة المخاطرة (0-100%)
+
+    # الغرض: توفير بيانات خاصة لتدريب نماذج ML
+
+def get_training_data_for_stockout()         # بيانات تدريب نفاد المخزون
+def get_item_sales_history(item_id, days=60) # تاريخ مبيعات صنف (لـ Prophet)
+def get_sales_stats_for_dashboard()            # إحصائيات لوحة التحكم
+def get_demand_training_data()                 # بيانات تدريب الطلب
+def get_credit_training_data()                 # بيانات تدريب مخاطر العملاء
+# الغرض: التنبؤ بالمبيعات المستقبلية باستخدام خوارزمية Prophet
+
+class ProphetForecastEngine:
+    def create_forecast(self, df, days: int):
+        # 1. تدريب النموذج على البيانات التاريخية
+        # 2. إضافة المناسبات اليمنية (الأعياد)
+        # 3. التنبؤ بالأيام المطلوبة
+        # 4. إرجاع: القيمة المتوقعة + الحد الأدنى + الحد الأقصى
+    # الغرض: التنبؤ بالطلب اليومي لكل دواء
+
+class DemandEngine:
+    # نموذج: Random Forest Regressor
+    # الميزات: معرف الصنف + يوم الأسبوع
+    # الناتج: الكمية المتوقعة للبيع
+    
+    def predict(self, item_id, target_date):
+        # يحول item_id إلى رقم encode
+        # يحدد يوم الأسبوع (0=الإثنين)
+        # يرجع التنبؤ
+# الغرض: التنبؤ باحتمالية تعثر العميل عن السداد
+
+class CreditEngine:
+    # نموذج: XGBoost Classifier
+    # المدخلات: 10 مؤشرات مالية
+    # الناتج: احتمالية التعثر (0.0 إلى 1.0)
+    
+    def predict(self, features: dict):
+        # يعالج البيانات
+        # يطبق النموذج
+        # يرجع: 0.15 (آمن) أو 0.85 (متعثر)
+# الغرض: تجميع وتنسيق جميع نماذج ML
+
+class MLEngine:
+    def __init__(self):
+        self.demand_engine = DemandEngine()    # للطلب
+        self.credit_engine = CreditEngine()    # للمخاطر الائتمانية
+    
+    def train_models(self):
+        # يدرب النموذجين بالتوازي (Threading)
+        # يحفظ النماذج المدربة
+    ┌─────────────┐     ┌─────────────┐
+│ DemandEngine │     │ CreditEngine │
+│   (Thread)   │────▶│   (Thread)   │
+└─────────────┘     └─────────────┘
+       │                   │
+       └─────────┬─────────┘
+                 ▼
+           MLEngine جاهز
+
+# الغرض: التنبؤ بنفاد المخزون باستخدام نموذجين معاً
+
+class HybridStockoutEngine:
+    def __init__(self):
+        self.prophet_models = {}      # نموذج لكل دواء (التنبؤ بالطلب)
+        self.lgbm_regressor = None     # نموذج توحيدي (حساب أيام النفاد)
+    
+    def train_models(self):
+        # 1. تدريب LightGBM على جميع الأصناف
+        # 2. تدريب Prophet على top 10 أصناف فقط (للسرعة)
+    
+    def predict_dashboard(self):
+        # للصنف في top 10: استخدم Prophet للتنبؤ بالطلب
+        # للبقية: استخدم المتوسط الحسابي
+        # أدخل الناتج في LightGBM لحساب أيام النفاد
+        # أرجع: الحالة (حرج/تحذير/آمن) + التوصية
+
+# الغرض: تبسيط استدعاء التنبؤ للـ API
+
+forecast_engine = ProphetForecastEngine()
+
+def forecast_item(item_id: int, days: int = 30):
+    df = get_daily_sales(item_id, days=365)  # جلب سنة كاملة
+    return forecast_engine.create_forecast(df, days)
+# الغرض: إنشاء تنبيهات بسيطة بدون ML
+
+def get_low_stock_alerts(threshold_days=7):
+    # للـ 50 صنف الأكثر مبيعاً فقط (للسرعة)
+    # حساب: المخزون الحالي ÷ الطلب المتوقع = أيام النفاد
+    # إذا ≤ 7 أيام: تنبيه حرج
+
+def get_expiry_alerts(days_threshold=30):
+    # جلب الأدوية المنتهية خلال 30 يوم
+    # تصنيف: حرج (≤7) / تحذير (≤30) / آمن
+# الغرض: اكتشاف الأنماط الخفية في المبيعات
+
+def analyze_sales_patterns(days: int = 90):
+    # 1. تفكيك السلسلة الزمنية (Trend + Seasonality + Residual)
+    # 2. حساب أفضل/أسوأ يوم في الأسبوع
+    # 3. حساب الأشهر الموسمية
+    # 4. تحديد اتجاه المبيعات (تصاعدي/تنازلي/مستقر)
+المبيعات = الاتجاه العام + الموسمية + العشوائية
+   ↓           ↓            ↓           ↓
+ 1500    =    1200    +    250    +    50
+(القيمة)   (النمو)   (السبت=يوم نشط)  (صدفة)
+
+# الغرض: حساب الخسارة المالية المتوقعة
+
+def run_monte_carlo_risk_analysis(months_ahead=6):
+    # 1. جلب الأدوية المنتهية خلال 6 أشهر
+    # 2. لكل دواء: شغل 1000 سيناريو عشوائي
+    # 3. حساب: expected_loss + worst_case_loss (95%) + probability
+    # 4. تجميع النتائج حسب الشهر
+# الغرض: تحويل نتائج Prophet إلى صيغة موحدة
+
+def format_prophet_forecast(forecast_df, days: int):
+    # يأخذ DataFrame من Prophet
+    # يرجع: قائمة من القواميس [{date, predicted, lower, upper}, ...]
+# الغرض: حفظ وتحميل النماذج المدربة
+
+class ModelPersistor:
+    def save(self, lgbm_model, prophet_models):
+        # حفظ في ملف pickle
+    
+    def load(self):
+        # تحميل النماذج
+        # التحقق من صلاحية النموذج (2 ساعة)
+        # الغرض: دوال مساعدة لحسابات نفاد المخزون
+
+def prepare_training_features(df_sales, df_stock):
+    # دمج المبيعات مع المخزون
+    # حساب: معدل البيع اليومي، التقلب، الأيام المتبقية
+
+def determine_stockout_status(days_out, threshold_days=30):
+    # تحديد اللون: أحمر (≤7)، برتقالي (≤30)، أخضر (>30)
+
+def generate_recommendation(status, pred_demand):
+    # توليد نص التوصية: "طلب مستعجل: 500 قطعة"
+    GET /forecast/sales/{item_id}?days=30        # تنبؤ بمبيعات دواء
+GET /forecast/category-demand/{cat_id}?days=30 # تنبؤ بمبيعات فئة
+GET /alerts/low-stock?threshold_days=7       # مخزون منخفض
+GET /alerts/expiry?days_threshold=30           # انتهاء صلاحية
+GET /eda/sales-patterns?days=90              # أنماط المبيعات
+GET /analytics/customer-credit-analysis        # تحليل مخاطر العملاء
+GET /analytics/global-demand?limit=10          # الطلب العالمي
+GET /analytics/category-wise-demand            # الطلب حسب الفئة
+GET /analytics/financial-loss?months_ahead=6   # التنبؤ بالخسائر
+GET /analytics/train-financial-models          # تدريب النماذج
+GET /analytics/dashboard?threshold_days=30&risk_filter=all  # لوحة المخزون
+GET /analytics/train-models                                  # تدريب النماذج (خلفية)
+
+GET /analytics/dashboard?threshold_days=30&risk_filter=all  # لوحة المخزون
+GET /analytics/train-models                                  # تدريب النماذج (خلفية)
+GET /drugs/list                              # قائمة جميع الأدوية
+# الغرض: تجميع كل شيء وتشغيل التطبيق
+
+app = FastAPI(title="Pharmacy Forecast System")
+# تسجيل جميع الـ Routers
+# تفعيل CORS للواجهة الأمامية
+┌─────────────┐    ┌─────────────┐    ┌─────────────┐    ┌─────────────┐
+│   المستخدم   │───▶│    API      │───▶│   Service   │───▶│  Repository │
+│  (Frontend)  │    │  (Endpoint)  │    │   (Logic)   │    │   (SQL)     │
+└─────────────┘    └─────────────┘    └─────────────┘    └─────────────┘
+       ▲                                    │                    │
+       │                                    ▼                    ▼
+       │                             ┌─────────────┐    ┌─────────────┐
+       │                             │  ML Model   │    │  SQL Server │
+       │                             │ (Prophet/   │    │  (Database) │
+       │                             │  XGBoost)   │    │             │
+       │                             └─────────────┘    └─────────────┘
+       │                                    │
+       └────────────────────────────────────┘
+                    (JSON Response)
+                
+    | الملف                   | الدور                    |
+| ----------------------- | ------------------------ |
+| `forecast_endpoints.py` | استقبال الطلب وتوجيهه    |
+| `sales_forecast.py`     | تنسيق العملية            |
+| `sales_repository.py`   | جلب البيانات التاريخية   |
+| `prophet_service.py`    | التنبؤ بالذكاء الاصطناعي |
+| `forecast_utils.py`     | تنسيق النتيجة النهائية   |
+
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /forecast/sales/{item_id}      │
+│  المستخدم يطلب تنبؤ لدواء رقم 105   │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  forecast_endpoints.py              │
+│  @router.get("/sales/{item_id}")    │
+│  async def get_sales_forecast():    │
+│      result = forecast_item(...)      │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: جلب البيانات التاريخية
+┌─────────────────────────────────────┐
+│  sales_forecast.py                  │
+│  def forecast_item(item_id, days):  │
+│      df = get_daily_sales(item_id,  │
+│                          days=365)  │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  sales_repository.py                │
+│  def get_daily_sales(item_id, days):│
+│      query = """                    │
+│        SELECT CAST(invoice_date     │
+│               AS DATE) AS ds,       │
+│        SUM(quantity) AS y           │
+│        FROM sales_detail_table      │
+│        WHERE item_id = 105          │
+│        AND date >= -365 days        │
+│        GROUP BY date                │
+│      """                            │
+│  return pd.read_sql(query, engine)  │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3: تدريب النموذج والتنبؤ
+┌─────────────────────────────────────┐
+│  prophet_service.py                 │
+│  class ProphetForecastEngine:       │
+│      def create_forecast(df, days): │
+│                                      │
+│  1. تجهيز البيانات:                 │
+│     df["ds"] = التاريخ              │
+│     df["y"] = الكمية المباعة        │
+│                                      │
+│  2. إنشاء وتدريب النموذج:           │
+│     model = Prophet(                 │
+│         weekly_seasonality=True,    │
+│         yearly_seasonality=True)    │
+│     model.add_country_holidays(     │
+│         country_name='Yemen')       │
+│     model.fit(df)  ← تدريب على      │
+│                      البيانات       │
+│                                      │
+│  3. إنشاء تواريخ المستقبل:          │
+│     future = model.make_future_     │
+│              dataframe(periods=30)  │
+│                                      │
+│  4. التنبؤ:                         │
+│     forecast = model.predict(future)│
+│     forecast يحتوي على:             │
+│     - yhat: القيمة المتوقعة         │
+│     - yhat_lower: الحد الأدنى       │
+│     - yhat_upper: الحد الأقصى       │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 4: تنسيق النتيجة
+┌─────────────────────────────────────┐
+│  forecast_utils.py                  │
+│  def format_prophet_forecast():     │
+│      for each row in forecast:      │
+│          result.append({             │
+│              "date": "2025-03-01",  │
+│              "predicted": 45.5,       │
+│              "lower": 38.2,           │
+│              "upper": 52.8            │
+│          })                         │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 5: إرجاع النتيجة للمستخدم
+┌─────────────────────────────────────┐
+│  {"data": {                          │
+│    "forecast": [                     │
+│      {"date": "2025-03-01",         │
+│       "predicted": 45.5,             │
+│       "lower": 38.2,                │
+│       "upper": 52.8},               │
+│      {"date": "2025-03-02", ...}    │
+│    ]                                 │
+│  }}                                  │
+└─────────────────────────────────────┘
+
+| الملف                    | الدور            |
+| ------------------------ | ---------------- |
+| `forecast_endpoints.py`  | استقبال الطلب    |
+| `category_repository.py` | جلب بيانات الفئة |
+| `prophet_service.py`     | نفس محرك التنبؤ  |
+| `forecast_utils.py`      | تنسيق النتيجة    |
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /forecast/category-demand/5    │
+│  تنبؤ لمبيعات فئة "أدوية السكري"  │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  forecast_endpoints.py              │
+│  @router.get("/category-demand/     │
+│              {category_id}")        │
+│  async def get_category_forecast(): │
+│      df = get_category_daily_sales()│
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: جلب بيانات الفئة (مجمعة من عدة أدوية)
+┌─────────────────────────────────────┐
+│  category_repository.py             │
+│  def get_category_daily_sales():    │
+│      query = """                    │
+│        SELECT date, SUM(quantity)   │
+│        FROM sales_detail_table s    │
+│        JOIN items_table i ON        │
+│             s.item_id = i.item_id   │
+│        JOIN pharmaceutical_group pg   │
+│             ON i.group_id = pg.     │
+│             group_id                │
+│        WHERE pg.group_id = 5  ← فئة│
+│        AND date >= -730 days        │
+│        GROUP BY date                │
+│      """                            │
+│  ← تجمع مبيعات جميع أدوية السكري   │
+│    في قيمة يومية واحدة              │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3-5: نفس خطوات التنبؤ بالدواء المفرد
+│  prophet_service.py → forecast_utils.py │
+└─────────────────────────────────────────┘
+
+| الملف                 | الدور            |
+| --------------------- | ---------------- |
+| `eda_endpoints.py`    | استقبال الطلب    |
+| `eda_service.py`      | التحليل الإحصائي |
+| `sales_repository.py` | جلب البيانات     |
+
+
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /eda/sales-patterns?days=90    │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  eda_endpoints.py                   │
+│  @router.get("/sales-patterns")     │
+│  async def get_sales_patterns():    │
+│      result = analyze_sales_patterns│
+│                 (days=90)           │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: جلب البيانات
+┌─────────────────────────────────────┐
+│  sales_repository.py                │
+│  def get_overall_sales_analysis():  │
+│      query = """                    │
+│        SELECT date, SUM(quantity)   │
+│        FROM sales_detail_table      │
+│        WHERE date >= -90 days       │
+│        GROUP BY date                │
+│      """                            │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3: التحليل الإحصائي المتقدم
+┌─────────────────────────────────────┐
+│  eda_service.py                     │
+│  def analyze_sales_patterns(days):  │
+│                                      │
+│  1. تجميع حسب أيام الأسبوع:         │
+│     daily_analysis = df.groupby(      │
+│         df.index.day_name())          │
+│     ← يعرف أي يوم الأكثر مبيعاً     │
+│        (السبت vs الأحد)              │
+│                                      │
+│  2. تجميع حسب الأشهر:               │
+│     monthly_analysis = df.groupby(    │
+│         df.index.month_name())        │
+│     ← يعرف الموسمية الشهرية         │
+│                                      │
+│  3. تفكيك السلسلة الزمنية:          │
+│     from statsmodels.tsa.seasonal    │
+│     import seasonal_decompose        │
+│                                      │
+│     decomposition = seasonal_       │
+│         decompose(df['quantity'],    │
+│         model='additive',            │
+│         period=7)  ← دورة أسبوعية   │
+│                                      │
+│     trend = decomposition.trend     │
+│     ← الاتجاه العام (صاعد/هابط)     │
+│                                      │
+│  4. مقارنة الاتجاهات:               │
+│     recent_trend = آخر 7 أيام       │
+│     overall_trend = كل الفترة       │
+│     if recent > overall:            │
+│         direction = "تصاعدي"        │
+│     else: "تنازلي" أو "مستقر"       │
+│                                      │
+│  5. تحديد الأيام الأفضل والأسوأ:    │
+│     best_day = max(daily_sales)     │
+│     worst_day = min(daily_sales)    │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 4: إرجاع النتائج
+┌─────────────────────────────────────┐
+│  {                                   │
+│    "daily_sales": [                  │
+│      {"day_name": "السبت",           │
+│       "total_quantity": 1500,       │
+│       "avg_quantity": 50},          │
+│      {"day_name": "الأحد", ...}      │
+│    ],                                │
+│    "monthly_sales": [...],          │
+│    "trend_analysis": {               │
+│      "recent_trend": 145.2,          │
+│      "overall_trend": 120.5,         │
+│      "trend_direction": "تصاعدي"    │
+│    },                                │
+│    "best_day": "السبت",              │
+│    "worst_day": "الأحد"              │
+│  }                                   │
+└─────────────────────────────────────┘
+
+
+| الملف                                    | الدور              |
+| ---------------------------------------- | ------------------ |
+| `analytics_endpoints.py`                 | استقبال الطلب      |
+| `database.py` / `customer_repository.py` | جلب بيانات العملاء |
+| `ml_service.py`                          | تنسيق النماذج      |
+| `credit_engine.py`                       | النموذج الذكي      |
+
+
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /analytics/customer-credit-    │
+│      analysis                        │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  analytics_endpoints.py             │
+│  @router.get("/customer-credit-     │
+│              analysis")             │
+│  def credit_analysis():             │
+│      data = db.get_customer_credit_ │
+│             analysis_ml(ml_engine)  │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: جلب بيانات العملاء المالية
+┌─────────────────────────────────────┐
+│  customer_repository.py             │
+│  def get_customer_credit_analysis_  │
+│                    ml(ml_engine):   │
+│      query = """                    │
+│        SELECT                        │
+│  ┌─────────────────────────────┐    │
+│  │ customer_id                 │    │
+│  │ customer_name               │    │
+│  │ credit_limit    ← الحد الائتماني │    │
+│  │ total_sales     ← إجمالي المبيعات│    │
+│  │ total_paid      ← إجمالي المسدد │    │
+│  │ invoice_count   ← عدد الفواتير  │    │
+│  │ avg_invoice_age_days ← متوسط    │    │
+│  │                      تأخر الدفع │    │
+│  │ sales_volatility ← تقلب المشتريات│    │
+│  │ max_invoice_value ← أكبر فاتورة │    │
+│  │ min_invoice_value ← أصغر فاتورة │    │
+│  │ receipt_count   ← عدد الإيصالات │    │
+│  │ total_receipts  ← إجمالي الإيصالات│   │
+│  │ current_debt    ← الدين المتبقي │    │
+│  └─────────────────────────────┘    │
+│        FROM customer_table c        │
+│        LEFT JOIN sales_invoices s   │
+│        ON c.customer_id = s.        │
+│           customer_id                 │
+│        WHERE date >= -2 years        │
+│        GROUP BY customer_id           │
+│      """                              │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3: تجهيز الميزات للنموذج
+┌─────────────────────────────────────┐
+│  لكل عميل في النتائج:               │
+│                                      │
+│  features = {                        │
+│      'credit_limit': 5000,           │
+│      'total_sales': 12000,           │
+│      'total_paid': 10500,            │
+│      'invoice_count': 15,            │
+│      'avg_invoice_age_days': 45, ←  │
+│          ↑ كلما زاد، خطر أكبر       │
+│      'sales_volatility': 2000,       │
+│      'max_invoice_value': 3000,      │
+│      'min_invoice_value': 100,       │
+│      'receipt_count': 10,            │
+│      'total_receipts': 8000          │
+│  }                                   │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 4: التنبؤ بالذكاء الاصطناعي
+┌─────────────────────────────────────┐
+│  ml_service.py                      │
+│  class MLEngine:                    │
+│      def predict_credit_risk():     │
+│          return self.credit_engine. │
+│                 predict(features)   │
+│            │                        │
+│            ▼                        │
+│  credit_engine.py                   │
+│  class CreditEngine:                │
+│      def predict(features):         │
+│                                      │
+│  1. تجهيز البيانات:                 │
+│     df = pd.DataFrame([features])   │
+│     X = self.scaler.transform(df)   │
+│        ↑ تطبيع القيم                │
+│                                      │
+│  2. التنبؤ:                         │
+│     proba = self.model.predict_proba│
+│             (X)[0][1]               │
+│        ↑ يرجع احتمالية التعثر       │
+│          (قيمة بين 0 و 1)           │
+│                                      │
+│  3. مثال:                           │
+│     عميل موثوق: 0.15 (15%)          │
+│     عميل متوسط: 0.55 (55%)          │
+│     عميل متعثر: 0.85 (85%)          │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 5: تصنيف المخاطر وإرجاع النتيجة
+┌─────────────────────────────────────┐
+│  if prob_risk < 0.3:                │
+│      level = "موثوق"               │
+│      color = "#0400EE" (أزرق)       │
+│  elif prob_risk < 0.6:              │
+│      level = "متوسط المخاطر"        │
+│      color = "#B67B23" (برتقالي)    │
+│  else:                              │
+│      level = "عالي المخاطر"         │
+│      color = "#BC2318" (أحمر)       │
+│                                      │
+│  النتيجة:                            │
+│  {                                   │
+│    "customer_name": "أحمد محمد",    │
+│    "current_debt": 1500,            │
+│    "credit_limit": 5000,            │
+│    "risk_score": "0.75",            │
+│    "risk_details": {                 │
+│        "level": "عالي المخاطر",      │
+│        "color": "#BC2318"            │
+│    },                                │
+│    "invoice_count": 12,             │
+│    "avg_invoice_age": 45.5 ← أيام  │
+│  }                                   │
+│  ← ترتيب تنازلي حسب الخطورة         │
+└─────────────────────────────────────┘
+| الملف                        | الدور                 |
+| ---------------------------- | --------------------- |
+| `stockout_endpoints.py`      | استقبال الطلب         |
+| `hybrid_stockout_service.py` | المحرك الهجين الرئيسي |
+| `ml_repository.py`           | بيانات التدريب        |
+| `inventory_repository.py`    | بيانات المخزون        |
+| `stockout_utils.py`          | أدوات الحساب          |
+
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /analytics/dashboard?          │
+│      threshold_days=30              │
+│  عرض لوحة تحكم نفاد المخزون         │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  stockout_endpoints.py              │
+│  @router.get("/dashboard")          │
+│  def get_stockout_dashboard():        │
+│      data = stockout_engine.        │
+│             predict_dashboard(30)     │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: التحقق من وجود النماذج
+┌─────────────────────────────────────┐
+│  hybrid_stockout_service.py         │
+│  class HybridStockoutEngine:        │
+│      def predict_dashboard():        │
+│                                      │
+│  if self.lgbm_regressor is None:    │
+│      print("النماذج غير موجودة")    │
+│      self.train_models() ← تدريب    │
+│                            فوري إذا │
+│                            لم تكن   │
+│                            موجودة   │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3: تدريب النماذج (إذا لزم الأمر)
+┌─────────────────────────────────────┐
+│  def train_models():                │
+│                                      │
+│  ┌─────────────────────────────┐    │
+│  │  جلب بيانات التدريب:        │    │
+│  │  ml_repository.py           │    │
+│  │  get_training_data_for_     │    │
+│  │      stockout()             │    │
+│  │                             │    │
+│  │  تجمع لكل صنف:              │    │
+│  │  - total_sold (إجمالي المبيعات)│  │
+│  │  - sales_std_dev (تقلب المبيعات)│ │
+│  │  - transaction_count (عدد العمليات)│ │
+│  │  - days_span (فترة البيع)   │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  دمج مع المخزون الحالي:     │    │
+│  │  inventory_repository.py    │    │
+│  │  get_current_stock()        │    │
+│  │                             │    │
+│  │  يحسب:                      │    │
+│  │  avg_daily_demand = total_  │    │
+│  │      sold / days_span       │    │
+│  │  target_days = current_     │    │
+│  │      stock / avg_daily_     │    │
+│  │      demand ← الأيام المتبقية│   │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  تدريب نموذج LightGBM:      │    │
+│  │  from lightgbm import       │    │
+│  │      LGBMRegressor          │    │
+│  │                             │    │
+│  │  الميزات (X):               │    │
+│  │  - current_stock            │    │
+│  │  - avg_daily_demand         │    │
+│  │  - sales_volatility         │    │
+│  │  - transaction_count        │    │
+│  │                             │    │
+│  │  الهدف (y):                 │    │
+│  │  - target_days (الأيام      │    │
+│  │    المتبقية الفعلية)        │    │
+│  │                             │    │
+│  │  lgbm_regressor.fit(X, y)   │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  تدريب نماذج Prophet        │    │
+│  │  للـ Top 10 أصناف فقط:      │    │
+│  │                             │    │
+│  │  for item_id in top_10:     │    │
+│  │      df = get_item_sales_   │    │
+│  │          history(item_id)     │    │
+│  │      model = Prophet()        │    │
+│  │      model.fit(df)            │    │
+│  │      prophet_models[item_id]  │    │
+│  │          = model              │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  حفظ النماذج في القرص:              │
+│  model_persistence.py                 │
+│  persistor.save(lgbm, prophets)     │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 4: التنبؤ لكل صنف في المخزون
+┌─────────────────────────────────────┐
+│  for each item in current_stock:    │
+│                                      │
+│  ┌─────────────────────────────┐    │
+│  │  1. التنبؤ بالطلب المستقبلي:│    │
+│  │                             │    │
+│  │  if item_id in prophet_     │    │
+│  │      models:  ← من Top 10   │    │
+│  │      future = model.        │    │
+│  │          make_future_       │    │
+│  │          dataframe(7)       │    │
+│  │      forecast = model.      │    │
+│  │          predict(future)    │    │
+│  │      pred_demand = forecast.│    │
+│  │          tail(7)['yhat'].   │    │
+│  │          mean()             │    │
+│  │  else:                      │    │
+│  │      pred_demand = total_   │    │
+│  │          sold / 90.0  ←     │    │
+│  │          متوسط بسيط         │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  2. تجهيز الميزات:            │    │
+│  │  stockout_utils.py            │    │
+│  │  prepare_regressor_input_   │    │
+│  │      features(row,          │    │
+│  │      pred_demand)           │    │
+│  │                             │    │
+│  │  features = {               │    │
+│  │      'current_stock': 50,   │    │
+│  │      'avg_daily_demand':    │    │
+│  │          pred_demand,       │    │
+│  │      'sales_volatility':    │    │
+│  │          0.3,               │    │
+│  │      'transaction_count':   │    │
+│  │          15                 │    │
+│  │  }                          │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  3. التنبؤ بالأيام المتبقية:  │    │
+│  │  predicted_days =             │    │
+│  │      lgbm_regressor.          │    │
+│  │      predict(features)[0]     │    │
+│  │                             │    │
+│  │  days_out = max(0,            │    │
+│  │      predicted_days)          │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  4. تحديد الحالة والتوصية:    │    │
+│  │  stockout_utils.py            │    │
+│  │                             │    │
+│  │  if days_out <= 7:            │    │
+│  │      status = "حرج"           │    │
+│  │      color = "#F44336" (أحمر) │   │
+│  │      recommendation =         │    │
+│  │          "طلب مستعجل: {      │    │
+│  │          pred_demand * 30}"     │    │
+│  │                             │    │
+│  │  elif days_out <= 30:         │    │
+│  │      status = "تحذير"         │    │
+│  │      color = "#FF9800"        │    │
+│  │      (برتقالي)                │    │
+│  │      recommendation =         │    │
+│  │          "طلب زيادة: {       │    │
+│  │          pred_demand * 14}"     │    │
+│  │                             │    │
+│  │  else:                        │    │
+│  │      status = "آمن"           │    │
+│  │      color = "#4CAF50" (أخضر) │   │
+│  │      recommendation =         │    │
+│  │          "المخزون كافٍ"        │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  5. حساب KPIs:                      │
+│  - critical: عدد الأصناف الحرجة     │
+│  - warning: عدد الأصناف المحذرة   │
+│  - safe: عدد الأصناف الآمنة         │
+│  - nearest_stockout: أقرب نفاد      │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 5: إرجاع النتيجة
+┌─────────────────────────────────────┐
+│  {                                   │
+│    "kpi": {                          │
+│      "critical": 5,  ← صنف حرج       │
+│      "warning": 12, ← صنف تحذير     │
+│      "safe": 83     ← صنف آمن        │
+│    },                                │
+│    "nearest_stockout": 3, ← بعد 3   │
+│                             أيام     │
+│    "data": [                        │
+│      {                               │
+│        "item_id": 105,               │
+│        "item_name": "باراسيتامول",   │
+│        "stock": 15,                  │
+│        "days_out": 3,                │
+│        "status": "حرج",              │
+│        "color": "#F44336",           │
+│        "recommendation": "طلب        │
+│            مستعجل: 450"              │
+│      },                              │
+│      ... ← مرتبة حسب الأيام         │
+│    ]                                 │
+│  }                                   │
+└─────────────────────────────────────┘
+
+| الملف                      | الدور            |
+| -------------------------- | ---------------- |
+| `analytics_endpoints.py`   | استقبال الطلب    |
+| `advanced_loss_service.py` | محاكاة المخاطر   |
+| `ml_service.py`            | التنبؤ بالطلب    |
+| `inventory_repository.py`  | الأدوية المنتهية |
+
+
+الخطوة 1: استقبال الطلب
+┌─────────────────────────────────────┐
+│  GET /analytics/financial-loss?     │
+│      months_ahead=6                 │
+│  التنبؤ بالخسارة لـ 6 أشهر قادمة    │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  analytics_endpoints.py             │
+│  def get_financial_loss_forecast(): │
+│      data = run_monte_carlo_        │
+│             risk_analysis(6)        │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 2: جلب الأدوية المهددة
+┌─────────────────────────────────────┐
+│  advanced_loss_service.py           │
+│  def run_monte_carlo_risk_analysis  │
+│                  (months_ahead):    │
+│                                      │
+│  # التحقق من تدريب النماذج          │
+│  if not ml_engine.is_trained:       │
+│      return {"error": "يجب تدريب     │
+│               النماذج أولاً"}        │
+│            │                        │
+│            ▼                        │
+│  # جلب الأدوية المنتهية خلال        │
+│  # 6 أشهر × 30 يوم = 180 يوم        │
+│  df_items = get_expiry_items(        │
+│      days_threshold=180)            │
+│  ← من inventory_repository.py         │
+│                                      │
+│  النتيجة: قائمة أدوية مع              │
+│  - days_left: الأيام المتبقية       │
+│  - total_quantity: الكمية             │
+│  - selling_price: السعر              │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 3: محاكاة مونت كارلو لكل دواء
+┌─────────────────────────────────────┐
+│  for each drug in df_items:         │
+│                                      │
+│  ┌─────────────────────────────┐    │
+│  │  1. جلب التنبؤ بالطلب:        │    │
+│  │  avg_demand = ml_engine.      │    │
+│  │      predict_demand(item_id)    │    │
+│  │  ← من demand_engine.py          │    │
+│  │                             │    │
+│  │  2. حساب الانحراف المعياري:     │    │
+│  │  std_dev = avg_demand * 0.2   │    │
+│  │  ← افتراض تقلب 20%              │    │
+│  │                             │    │
+│  │  3. تشغيل 1000 سيناريو:        │    │
+│  │  NUM_SIMULATIONS = 1000         │    │
+│  │                             │    │
+│  │  for i in range(1000):          │    │
+│  │      # توليد طلب عشوائي         │    │
+│  │      daily_demand = np.random.  │    │
+│  │          normal(avg_demand,     │    │
+│  │          std_dev, days_left)    │    │
+│  │                             │    │
+│  │      # حساب المبيعات في كل      │    │
+│  │      # سيناريو                  │    │
+│  │      total_sales = sum(         │    │
+│  │          daily_demand)          │    │
+│  │                             │    │
+│  │      # المخزون المتبقي          │    │
+│  │      remaining = max(0,         │    │
+│  │          current_stock -        │    │
+│  │          total_sales)           │    │
+│  │                             │    │
+│  │      # الخسارة في هذا السيناريو │    │
+│  │      loss = remaining × price     │    │
+│  │                             │    │
+│  │  4. حساب الإحصائيات:            │    │
+│  │  expected_loss = mean(losses)   │    │
+│  │      ← المتوسط                  │    │
+│  │  var_95 = percentile(losses, 95)│    │
+│  │      ← أسوأ 5% من الحالات       │    │
+│  │  probability = mean(losses > 0) │    │
+│  │      ← احتمال حدوث خسارة         │    │
+│  │                             │    │
+│  │  5. تصنيف الخطورة:              │    │
+│  │  if probability > 0.8:            │    │
+│  │      risk_level = "Critical"      │    │
+│  │  elif probability > 0.5:            │    │
+│  │      risk_level = "High"            │    │
+│  │  else:                            │    │
+│  │      risk_level = "Low"             │
+│  └─────────────────────────────┘    │
+└─────────────────────────────────────┘
+            │
+            ▼
+الخطوة 4: تجميع النتائج
+┌─────────────────────────────────────┐
+│  df_loss = pd.DataFrame(results)      │
+│                                      │
+│  # تجميع حسب الشهر                   │
+│  grouped = df_loss.groupby('month')  │
+│                                      │
+│  return {                             │
+│    "summary": {                       │
+│      "total_expected_loss": 45000.50, │
+│      "total_var_95": 78000.00,        │
+│      "items_at_risk": 25              │
+│    },                                 │
+│    "details": [                       │
+│      {                                │
+│        "month": "2025-03",            │
+│        "item_name": "أنسولين",        │
+│        "expected_loss": 2500.00,      │
+│        "var_95": 4000.00,             │
+│        "probability": 0.85,           │
+│        "risk_level": "Critical"       │
+│      },                               │
+│      ...                              │
+│    ]                                  │
+│  }                                    │
+└─────────────────────────────────────┘
+
+| الملف                     | الدور                 |
+| ------------------------- | --------------------- |
+| `alert_endpoints.py`      | استقبال الطلب         |
+| `simple_alerts.py`        | المنطق البسيط         |
+| `sales_repository.py`     | الأصناف الأكثر مبيعاً |
+| `inventory_repository.py` | المخزون الحالي        |
+| `ml_service.py`           | التنبؤ بالطلب         |
+
+
+┌─────────────────────────────────────┐
+│  GET /alerts/low-stock?             │
+│      threshold_days=7               │
+│  أو                                 │
+│  GET /alerts/expiry?                │
+│      days_threshold=30              │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  alert_endpoints.py                 │
+│  def low_stock_alerts():            │
+│      alerts = get_low_stock_        │
+│               alerts(7)               │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  simple_alerts.py                   │
+│                                      │
+│  def get_low_stock_alerts():        │
+│  ┌─────────────────────────────┐    │
+│  │  # لتحسين الأداء، نفحص فقط  │    │
+│  │  # الـ 50 صنف الأكثر مبيعاً │    │
+│  │  top_items = get_top_items(  │    │
+│  │      limit=50)               │    │
+│  │  ← من sales_repository.py    │    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  ┌─────────────────────────────┐    │
+│  │  # جلب المخزون الحالي       │    │
+│  │  all_stock = get_current_   │    │
+│  │      stock()                 │    │
+│  │  ← من inventory_repository.py│    │
+│  └─────────────────────────────┘    │
+│            │                        │
+│            ▼                        │
+│  for each item in top_50:           │
+│      ┌─────────────────────────┐    │
+│      │ # التنبؤ بالطلب اليومي  │    │
+│      │ avg_daily = ml_engine.    │    │
+│      │     predict_demand(      │    │
+│      │     item_id)             │    │
+│      │                         │    │
+│      │ # حساب أيام النفاد      │    │
+│      │ days_to_stock_out =     │    │
+│      │     current_stock /     │    │
+│      │     avg_daily           │    │
+│      │                         │    │
+│      │ if days_to_stock_out    │    │
+│      │     <= 7:               │    │
+│      │     alerts.append({     │    │
+│      │         "item_id": 105, │    │
+│      │         "current_stock":│    │
+│      │             15,         │    │
+│      │         "ai_avg_daily_  │    │
+│      │             demand": 2.5│    │
+│      │         "days_to_       │    │
+│      │             stock_out": │    │
+│      │             6.0,        │    │
+│      │         "is_critical":   │    │
+│      │             True        │    │
+│      │     })                  │    │
+│      └─────────────────────────┘    │
+└─────────────────────────────────────┘
+            │
+            ▼
+┌─────────────────────────────────────┐
+│  def get_expiry_alerts():           │
+│  # أبسط من السابق                   │
+│  df = get_expiry_items(30)          │
+│  # مباشرة من الاستعلام SQL          │
+│  for each row:                      │
+│      alerts.append({                │
+│          "item_name": "...",         │
+│          "days_left": 15,           │
+│          "urgency_level":            │
+│              "تحذير" if <=30         │
+│              else "آمن"              │
+│      })                             │
+└─────────────────────────────────────┘
+
+| العملية                 | الملفات الرئيسية                                                          | التقنية المستخدمة      |
+| ----------------------- | ------------------------------------------------------------------------- | ---------------------- |
+| **التنبؤ بمبيعات دواء** | `forecast_endpoints.py` → `sales_forecast.py` → `prophet_service.py`      | Prophet (فيسبوك)       |
+| **التنبؤ بالفئة**       | `forecast_endpoints.py` → `category_repository.py` → `prophet_service.py` | Prophet + تجميع فئوي   |
+| **التحليل الاستكشافي**  | `eda_endpoints.py` → `eda_service.py`                                     | seasonal\_decompose    |
+| **مخاطر العملاء**       | `analytics_endpoints.py` → `customer_repository.py` → `credit_engine.py`  | XGBoost                |
+| **نفاد المخزون**        | `stockout_endpoints.py` → `hybrid_stockout_service.py`                    | Prophet + LightGBM     |
+| **الخسائر المالية**     | `analytics_endpoints.py` → `advanced_loss_service.py`                     | Monte Carlo Simulation |
+| **التنبيهات**           | `alert_endpoints.py` → `simple_alerts.py`                                 | قواعد بسيطة + ML       |
+
+

@@ -1,0 +1,1218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\coditemchronic\\coditemchronic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\coditemchronic\\coditemchronic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\codingdegreessupplier\\coding_degrees_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\codingdegreessupplier\\coding_degrees_supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\codinginventoryfile\\coding_inventory_file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\codinginventoryfile\\coding_inventory_file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\customerencoding\\codingcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\customerencoding\\codingcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\effectivematerials\\effectivematerials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\effectivematerials\\effectivematerials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\drugmanufacturers\\drug_manufacturers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\drugmanufacturers\\drug_manufacturers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\countryencoding\\country_coding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\countryencoding\\country_coding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\codsuppliergroupe\\codsuppliergroupe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\codsuppliergroupe\\codsuppliergroupe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\inventoryoperations\\presentation\\view\\dailogform\\invoicepurchase\\itemsearch\\itemsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\inventoryoperations\\presentation\\view\\dailogform\\invoicepurchase\\itemsearch\\itemsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\inventoryoperations\\presentation\\view\\dailogform\\invoicepurchase\\itemsearch\\model\\searchitems_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\inventoryoperations\\presentation\\view\\dailogform\\invoicepurchase\\itemsearch\\model\\searchitems_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\model\\itemencoding_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\model\\itemencoding_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\expiryperiodencoding\\expiry_period_encoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\expiryperiodencoding\\expiry_period_encoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\model\\report\\item_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\model\\report\\item_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\forecastform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|c:\\users\\waleedabdalmalik\\desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\model\\allfunactionforitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\model\\allfunactionforitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\customerencoding\\model\\customer_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\customerencoding\\model\\customer_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\customerencoding\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\customerencoding\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\unite\\theme\\apptheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\unite\\theme\\apptheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\barcodeconfiguration\\barcode_configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\barcodeconfiguration\\barcode_configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\barcodeconfiguration\\barcode_configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\barcodeconfiguration\\barcode_configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\unite\\theme\\datagrideviewtheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\unite\\theme\\datagrideviewtheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\service\\enablecontrol\\enablecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\service\\enablecontrol\\enablecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\service\\maketextboxnumber\\maketextboxnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\service\\maketextboxnumber\\maketextboxnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\service\\maketextboxnumber\\getnextnumbercode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\service\\maketextboxnumber\\getnextnumbercode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\service\\showalldailogwindow\\showalldailogwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\service\\showalldailogwindow\\showalldailogwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\important\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\important\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\service\\showpanel\\showforminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\service\\showpanel\\showforminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\dailogshow\\forallsave\\oksave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\dailogshow\\forallsave\\oksave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\dailogshow\\forallsave\\deleteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\dailogshow\\forallsave\\deleteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\dailogshow\\forallsave\\foralltextbox\\foremtyfeild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\dailogshow\\forallsave\\foralltextbox\\foremtyfeild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\dailogshow\\forallsave\\foralltextbox\\txtboxcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\dailogshow\\forallsave\\foralltextbox\\txtboxcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\unite\\theme\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\unite\\theme\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\stockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\expiryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\stockoutreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\stockoutreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\htmlgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\htmlgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\marketreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\marketreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\forecastreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\forecastreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\marketanalysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\edaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\creditriskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\creditriskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\edareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\edareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\home\\presentation\\view_model\\slidingmenu\\slidingpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\home\\presentation\\view_model\\slidingmenu\\slidingpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\home\\presentation\\view\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\home\\presentation\\view\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\marketparts\\marketchartshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\marketparts\\marketchartshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\expiryrisksection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\expiryrisksection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\expiryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\expiryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\expiryitemssection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\expiryitemssection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\helpers\\reports\\expiryfinancialsection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\helpers\\reports\\expiryfinancialsection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\adjusting_the_percentage_increase_insellings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\adjusting_the_percentage_increase_insellings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\encoding\\view\\dailogform\\encodingitems\\adjusting_the_percentage_increase_insellings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\encoding\\view\\dailogform\\encodingitems\\adjusting_the_percentage_increase_insellings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\report\\view\\reportpanel\\reportpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\report\\view\\reportpanel\\reportpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\settings\\presentation\\view_model\\lanandthemfunaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\settings\\presentation\\view_model\\lanandthemfunaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\systemmanagement\\view\\dailogform\\system_initialization\\model\\system_initialization_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\systemmanagement\\view\\dailogform\\system_initialization\\model\\system_initialization_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\systemmanagement\\view\\dailogform\\system_initialization\\model\\allfunaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\systemmanagement\\view\\dailogform\\system_initialization\\model\\allfunaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\core\\dailogshow\\forallsave\\successfuldeleted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:core\\dailogshow\\forallsave\\successfuldeleted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\ai\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:ai\\forms\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\home\\presentation\\view\\homescreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\home\\presentation\\view\\homescreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\home\\presentation\\view\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\home\\presentation\\view\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\salesreturns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\salesreturns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\salesreturns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\salesreturns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\model\\returnsales_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}|system_optemos.csproj|solutionrelative:feature\\inventoryoperations\\presentation\\view\\dailogform\\salesreturns\\model\\returnsales_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 465,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "coding_degrees_supplier.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodingDegreesSupplier\\coding_degrees_supplier.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CodingDegreesSupplier\\coding_degrees_supplier.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodingDegreesSupplier\\coding_degrees_supplier.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CodingDegreesSupplier\\coding_degrees_supplier.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:40:51.463Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Drug_Manufacturers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\DrugManufacturers\\Drug_Manufacturers.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\DrugManufacturers\\Drug_Manufacturers.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\DrugManufacturers\\Drug_Manufacturers.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\DrugManufacturers\\Drug_Manufacturers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:39:58.469Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EffectiveMaterials.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EffectiveMaterials\\EffectiveMaterials.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EffectiveMaterials\\EffectiveMaterials.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EffectiveMaterials\\EffectiveMaterials.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EffectiveMaterials\\EffectiveMaterials.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:17:00.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "codingCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\codingCustomer.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\codingCustomer.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\codingCustomer.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\codingCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T20:12:51.678Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "codItemChronic.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodItemChronic\\codItemChronic.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CodItemChronic\\codItemChronic.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodItemChronic\\codItemChronic.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CodItemChronic\\codItemChronic.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:16:08.06Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Coding_Inventory_File.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodingInventoryFile\\Coding_Inventory_File.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CodingInventoryFile\\Coding_Inventory_File.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CodingInventoryFile\\Coding_Inventory_File.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CodingInventoryFile\\Coding_Inventory_File.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:16:02.745Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "country_coding.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CountryEncoding\\country_coding.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CountryEncoding\\country_coding.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CountryEncoding\\country_coding.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CountryEncoding\\country_coding.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:16:21.196Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "codSupplierGroupe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\codSupplierGroupe\\codSupplierGroupe.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\codSupplierGroupe\\codSupplierGroupe.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\codSupplierGroupe\\codSupplierGroupe.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\codSupplierGroupe\\codSupplierGroupe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:39:47.62Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemSearch.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\ItemSearch.cs",
+              "RelativeDocumentMoniker": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\ItemSearch.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\ItemSearch.cs",
+              "RelativeToolTip": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\ItemSearch.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwDwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:19:52.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "searchItems_DB.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\model\\searchItems_DB.cs",
+              "RelativeDocumentMoniker": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\model\\searchItems_DB.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\model\\searchItems_DB.cs",
+              "RelativeToolTip": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\InvoicePurchase\\ItemSearch\\model\\searchItems_DB.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:19:44.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "item_report.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\report\\item_report.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\report\\item_report.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\report\\item_report.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\report\\item_report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:50.289Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Expiry_Period_Encoding.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\ExpiryPeriodEncoding\\Expiry_Period_Encoding.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\ExpiryPeriodEncoding\\Expiry_Period_Encoding.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\ExpiryPeriodEncoding\\Expiry_Period_Encoding.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\ExpiryPeriodEncoding\\Expiry_Period_Encoding.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T11:23:00.62Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ItemEncoding_DB.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\ItemEncoding_DB.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\ItemEncoding_DB.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\ItemEncoding_DB.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\ItemEncoding_DB.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAL0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:34.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Barcode_Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:15:29.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "model.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\model.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\model.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\model.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\model.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:39.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:04:11.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ForecastForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ForecastForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\ForecastForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ForecastForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\ForecastForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:31:17.155Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ForecastForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ForecastForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\ForecastForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ForecastForm.cs",
+              "RelativeToolTip": "AI\\Forms\\ForecastForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAhwBEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:31:54.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllFunactionForitem.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\AllFunactionForitem.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\AllFunactionForitem.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\AllFunactionForitem.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\Model\\AllFunactionForitem.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwDcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:28.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "customer_DB.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\customer_DB.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\customer_DB.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\customer_DB.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\customer_DB.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T11:23:27.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppTheme.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\AppTheme.cs",
+              "RelativeDocumentMoniker": "Core\\Unite\\Theme\\AppTheme.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\AppTheme.cs",
+              "RelativeToolTip": "Core\\Unite\\Theme\\AppTheme.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:14:21.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\Model.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\Model.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\Model.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\CustomerEncoding\\Model\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:17:58.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Barcode_Configuration.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\BarcodeConfiguration\\Barcode_Configuration.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:15:26.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DataGrideViewTheme.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\DataGrideViewTheme.cs",
+              "RelativeDocumentMoniker": "Core\\Unite\\Theme\\DataGrideViewTheme.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\DataGrideViewTheme.cs",
+              "RelativeToolTip": "Core\\Unite\\Theme\\DataGrideViewTheme.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T23:14:44.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Dal.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\important\\Dal.cs",
+              "RelativeDocumentMoniker": "Core\\important\\Dal.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\important\\Dal.cs",
+              "RelativeToolTip": "Core\\important\\Dal.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:57:04.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OkSave.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\OkSave.cs",
+              "RelativeDocumentMoniker": "Core\\dailogShow\\ForAllSave\\OkSave.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\OkSave.cs [Design]",
+              "RelativeToolTip": "Core\\dailogShow\\ForAllSave\\OkSave.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:58:19.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ShowFormInPanel.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\showPanel\\ShowFormInPanel.cs",
+              "RelativeDocumentMoniker": "Core\\Service\\showPanel\\ShowFormInPanel.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\showPanel\\ShowFormInPanel.cs",
+              "RelativeToolTip": "Core\\Service\\showPanel\\ShowFormInPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:56:01.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnableControl.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\EnableControl\\EnableControl.cs",
+              "RelativeDocumentMoniker": "Core\\Service\\EnableControl\\EnableControl.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\EnableControl\\EnableControl.cs",
+              "RelativeToolTip": "Core\\Service\\EnableControl\\EnableControl.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:27:04.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ShowAllDailogWindow.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\ShowAllDailogWindow\\ShowAllDailogWindow.cs",
+              "RelativeDocumentMoniker": "Core\\Service\\ShowAllDailogWindow\\ShowAllDailogWindow.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\ShowAllDailogWindow\\ShowAllDailogWindow.cs",
+              "RelativeToolTip": "Core\\Service\\ShowAllDailogWindow\\ShowAllDailogWindow.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:31:06.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetNextNumberCode.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\MakeTextBoxNumber\\GetNextNumberCode.cs",
+              "RelativeDocumentMoniker": "Core\\Service\\MakeTextBoxNumber\\GetNextNumberCode.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\MakeTextBoxNumber\\GetNextNumberCode.cs",
+              "RelativeToolTip": "Core\\Service\\MakeTextBoxNumber\\GetNextNumberCode.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:56:52.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MakeTextBoxNumber.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\MakeTextBoxNumber\\MakeTextBoxNumber.cs",
+              "RelativeDocumentMoniker": "Core\\Service\\MakeTextBoxNumber\\MakeTextBoxNumber.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Service\\MakeTextBoxNumber\\MakeTextBoxNumber.cs",
+              "RelativeToolTip": "Core\\Service\\MakeTextBoxNumber\\MakeTextBoxNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:56:06.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ForEmtyFeild.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\ForAllTextBox\\ForEmtyFeild.cs",
+              "RelativeDocumentMoniker": "Core\\dailogShow\\ForAllSave\\ForAllTextBox\\ForEmtyFeild.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\ForAllTextBox\\ForEmtyFeild.cs [Design]",
+              "RelativeToolTip": "Core\\dailogShow\\ForAllSave\\ForAllTextBox\\ForEmtyFeild.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:26:41.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "txtBoxCheck.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\ForAllTextBox\\txtBoxCheck.cs",
+              "RelativeDocumentMoniker": "Core\\dailogShow\\ForAllSave\\ForAllTextBox\\txtBoxCheck.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\ForAllTextBox\\txtBoxCheck.cs",
+              "RelativeToolTip": "Core\\dailogShow\\ForAllSave\\ForAllTextBox\\txtBoxCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:26:43.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "Core\\Unite\\Theme\\ThemeManager.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\Unite\\Theme\\ThemeManager.cs",
+              "RelativeToolTip": "Core\\Unite\\Theme\\ThemeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:37:36.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StockForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\StockForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\StockForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\StockForm.cs",
+              "RelativeToolTip": "AI\\Forms\\StockForm.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAEwAkBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T21:42:53.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "StockForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\StockForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\StockForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\StockForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\StockForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T21:42:51.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DeleteForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\DeleteForm.cs",
+              "RelativeDocumentMoniker": "Core\\dailogShow\\ForAllSave\\DeleteForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\DeleteForm.cs [Design]",
+              "RelativeToolTip": "Core\\dailogShow\\ForAllSave\\DeleteForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:26:50.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ExpiryForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ExpiryForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\ExpiryForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ExpiryForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\ExpiryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T20:43:01.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StockoutReport.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\StockoutReport.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\StockoutReport.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\StockoutReport.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\StockoutReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T22:14:06.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HtmlGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\HtmlGenerator.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\HtmlGenerator.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\HtmlGenerator.cs",
+              "RelativeToolTip": "AI\\Helpers\\HtmlGenerator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:02.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ExpiryForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ExpiryForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\ExpiryForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\ExpiryForm.cs",
+              "RelativeToolTip": "AI\\Forms\\ExpiryForm.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAawC4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:05:03.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MarketReport.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\MarketReport.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\MarketReport.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\MarketReport.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\MarketReport.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwCUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T21:56:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MarketAnalysisForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MarketAnalysisForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\MarketAnalysisForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MarketAnalysisForm.cs",
+              "RelativeToolTip": "AI\\Forms\\MarketAnalysisForm.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAYwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:24:49.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UIHelper.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\UIHelper.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\UIHelper.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\UIHelper.cs",
+              "RelativeToolTip": "AI\\Helpers\\UIHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:56.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ForecastReport.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ForecastReport.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\ForecastReport.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ForecastReport.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\ForecastReport.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:32.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EDAForm.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\EDAForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\EDAForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\EDAForm.cs",
+              "RelativeToolTip": "AI\\Forms\\EDAForm.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAqwK8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:21:22.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CreditRiskForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\CreditRiskForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\CreditRiskForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\CreditRiskForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\CreditRiskForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T20:28:55.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EDAForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\EDAForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\EDAForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\EDAForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\EDAForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:21:06.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MarketAnalysisForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MarketAnalysisForm.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\MarketAnalysisForm.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MarketAnalysisForm.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\MarketAnalysisForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:24:43.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EDAReport.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\EDAReport.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\EDAReport.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\EDAReport.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\EDAReport.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAJEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:48:42.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "slidingPanel.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view_model\\slidingMenu\\slidingPanel.cs",
+              "RelativeDocumentMoniker": "Feature\\Home\\Presentation\\view_model\\slidingMenu\\slidingPanel.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view_model\\slidingMenu\\slidingPanel.cs",
+              "RelativeToolTip": "Feature\\Home\\Presentation\\view_model\\slidingMenu\\slidingPanel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T20:27:37.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "HomeScreen.cs [Design - Arabic]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "RelativeDocumentMoniker": "Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.cs [Design - Arabic]",
+              "RelativeToolTip": "Feature\\Home\\Presentation\\view\\HomeScreen.cs [Design - Arabic]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:00:27.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ExpiryReport.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryReport.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\ExpiryReport.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryReport.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\ExpiryReport.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAcwLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:26.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ExpiryItemsSection.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryItemsSection.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\ExpiryItemsSection.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryItemsSection.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\ExpiryItemsSection.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:20.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ExpiryRiskSection.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryRiskSection.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\ExpiryRiskSection.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryRiskSection.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\ExpiryRiskSection.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:35.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "MarketChartsHtml.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\MarketParts\\MarketChartsHtml.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\MarketParts\\MarketChartsHtml.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\MarketParts\\MarketChartsHtml.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\MarketParts\\MarketChartsHtml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAcwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:47.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ExpiryFinancialSection.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryFinancialSection.cs",
+              "RelativeDocumentMoniker": "AI\\Helpers\\Reports\\ExpiryFinancialSection.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Helpers\\Reports\\ExpiryFinancialSection.cs",
+              "RelativeToolTip": "AI\\Helpers\\Reports\\ExpiryFinancialSection.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA2wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:08.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "adjusting_the_percentage_increase_insellings.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:58.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "adjusting_the_percentage_increase_insellings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "RelativeDocumentMoniker": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs [Design]",
+              "RelativeToolTip": "Feature\\Encoding\\View\\dailogForm\\EncodingItems\\adjusting_the_percentage_increase_insellings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:33:55.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ReportPanel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Report\\view\\ReportPanel\\ReportPanel.cs",
+              "RelativeDocumentMoniker": "Feature\\Report\\view\\ReportPanel\\ReportPanel.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Report\\view\\ReportPanel\\ReportPanel.cs [Design]",
+              "RelativeToolTip": "Feature\\Report\\view\\ReportPanel\\ReportPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:32:58.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:32:36.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LanAndThemFunaction.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Settings\\Presentation\\view_model\\LanAndThemFunaction.cs",
+              "RelativeDocumentMoniker": "Feature\\Settings\\Presentation\\view_model\\LanAndThemFunaction.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Settings\\Presentation\\view_model\\LanAndThemFunaction.cs",
+              "RelativeToolTip": "Feature\\Settings\\Presentation\\view_model\\LanAndThemFunaction.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:32:09.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "System_Initialization_DB.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\System_Initialization_DB.cs",
+              "RelativeDocumentMoniker": "Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\System_Initialization_DB.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\System_Initialization_DB.cs",
+              "RelativeToolTip": "Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\System_Initialization_DB.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAUwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:31:54.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AllFunaction.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\AllFunaction.cs",
+              "RelativeDocumentMoniker": "Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\AllFunaction.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\AllFunaction.cs",
+              "RelativeToolTip": "Feature\\SystemManagement\\view\\dailogForm\\System_Initialization\\Model\\AllFunaction.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:31:48.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "successfulDeleted.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\successfulDeleted.cs",
+              "RelativeDocumentMoniker": "Core\\dailogShow\\ForAllSave\\successfulDeleted.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Core\\dailogShow\\ForAllSave\\successfulDeleted.cs [Design]",
+              "RelativeToolTip": "Core\\dailogShow\\ForAllSave\\successfulDeleted.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:26:57.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "MainDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\MainDashboard.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MainDashboard.cs",
+              "RelativeToolTip": "AI\\Forms\\MainDashboard.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAADwv6UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:23:02.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MainDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "AI\\Forms\\MainDashboard.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\AI\\Forms\\MainDashboard.cs [Design]",
+              "RelativeToolTip": "AI\\Forms\\MainDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:23:00.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "HomeScreen.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.Designer.cs",
+              "RelativeDocumentMoniker": "Feature\\Home\\Presentation\\view\\HomeScreen.Designer.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.Designer.cs",
+              "RelativeToolTip": "Feature\\Home\\Presentation\\view\\HomeScreen.Designer.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAQwAUBAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:02:48.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "HomeScreen.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "RelativeDocumentMoniker": "Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "RelativeToolTip": "Feature\\Home\\Presentation\\view\\HomeScreen.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:01:02.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-18T00:54:54.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-18T00:36:19.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "SalesReturns.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "RelativeDocumentMoniker": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs [Design]",
+              "RelativeToolTip": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:36:04.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "SalesReturns.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "RelativeDocumentMoniker": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "RelativeToolTip": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\SalesReturns.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAIwI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:36:05.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "returnSales_DB.cs",
+              "DocumentMoniker": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\Model\\returnSales_DB.cs",
+              "RelativeDocumentMoniker": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\Model\\returnSales_DB.cs",
+              "ToolTip": "C:\\Users\\WaleedAbdAlmalik\\Desktop\\\u0646\u0633\u062E\u0629 \u0646\u0630\u064A\u0631 \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062A\u062E\u0631\u062C\\system_optemos\\Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\Model\\returnSales_DB.cs",
+              "RelativeToolTip": "Feature\\InventoryOperations\\Presentation\\view\\dailogForm\\SalesReturns\\Model\\returnSales_DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T00:36:05.28Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 249,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

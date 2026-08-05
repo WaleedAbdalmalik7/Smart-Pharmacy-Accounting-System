@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>524, 6</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>192, 30</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>شاشة العمليات المخزنية</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="flowLayoutPanel1.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnOpening_balances_items.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1074, 10</value>
+  </data>
+  <data name="btnOpening_balances_items.Text" xml:space="preserve">
+    <value>الأرصدة الافتتاجية للأصناف</value>
+  </data>
+  <data name="btnPurchase_Invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>898, 10</value>
+  </data>
+  <data name="btnPurchase_Invoices.Text" xml:space="preserve">
+    <value>فواتير المشتريات</value>
+  </data>
+  <data name="btnSales_Invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>722, 10</value>
+  </data>
+  <data name="btnSales_Invoices.Text" xml:space="preserve">
+    <value>فواتير المبيعات</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>546, 10</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Text" xml:space="preserve">
+    <value>أمر صرف مخزني</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>370, 10</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Text" xml:space="preserve">
+    <value>أمر توريد مخزني</value>
+  </data>
+  <data name="btndamaged_goods.Location" type="System.Drawing.Point, System.Drawing">
+    <value>194, 10</value>
+  </data>
+  <data name="btndamaged_goods.Text" xml:space="preserve">
+    <value>أمر صرف مخزني للتوالف</value>
+  </data>
+  <data name="btnWarehouse_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 10</value>
+  </data>
+  <data name="btnWarehouse_order.Text" xml:space="preserve">
+    <value>أمر صرف مخزني للمنتهيات</value>
+  </data>
+  <data name="btnInventory_adjustments.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1074, 159</value>
+  </data>
+  <data name="btnInventory_adjustments.Text" xml:space="preserve">
+    <value>التسويات الجردية</value>
+  </data>
+  <data name="btnReturn_purchases.Location" type="System.Drawing.Point, System.Drawing">
+    <value>898, 159</value>
+  </data>
+  <data name="btnReturn_purchases.Text" xml:space="preserve">
+    <value>مردود مشتريات</value>
+  </data>
+  <data name="btnSales_return.Location" type="System.Drawing.Point, System.Drawing">
+    <value>722, 159</value>
+  </data>
+  <data name="btnSales_return.Text" xml:space="preserve">
+    <value>مردود مبيعات</value>
+  </data>
+  <data name="btnRegister_Order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>546, 159</value>
+  </data>
+  <data name="btnRegister_Order.Text" xml:space="preserve">
+    <value>تسجيل طلبية</value>
+  </data>
+  <data name="btnFree_invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>370, 159</value>
+  </data>
+  <data name="btnFree_invoices.Text" xml:space="preserve">
+    <value>الفواتير المجانية</value>
+  </data>
+  <data name="btnMake_price_offers.Location" type="System.Drawing.Point, System.Drawing">
+    <value>194, 159</value>
+  </data>
+  <data name="btnMake_price_offers.Text" xml:space="preserve">
+    <value>عمل عروض سعر</value>
+  </data>
+  <data name="btnCost_settlement.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 159</value>
+  </data>
+  <data name="btnCost_settlement.Text" xml:space="preserve">
+    <value>تسوية الكلفة للمخازن</value>
+  </data>
+  <data name="btnTransfer_between_stores.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1074, 308</value>
+  </data>
+  <data name="btnTransfer_between_stores.Text" xml:space="preserve">
+    <value> تحويل بين المخازن</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>898, 308</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Text" xml:space="preserve">
+    <value>تحويل مخزني صادر لمخزن.</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>722, 308</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Text" xml:space="preserve">
+    <value>تحويل مخزني وارد لمخزن</value>
+  </data>
+  <data name="btnTransfer_between_branches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>546, 308</value>
+  </data>
+  <data name="btnTransfer_between_branches.Text" xml:space="preserve">
+    <value> تحويل بين الفروع</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>370, 308</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Text" xml:space="preserve">
+    <value>أمر تحويل بين الفروع</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>194, 308</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Text" xml:space="preserve">
+    <value>تحويل وارد لفرع</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 308</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Text" xml:space="preserve">
+    <value>تحويل صادر لفرع</value>
+  </data>
+  <data name="btnPhysical_inventory.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1074, 457</value>
+  </data>
+  <data name="btnPhysical_inventory.Text" xml:space="preserve">
+    <value>الجرد الفعلــي</value>
+  </data>
+  <data name="btnInstallation_of_items.Location" type="System.Drawing.Point, System.Drawing">
+    <value>898, 457</value>
+  </data>
+  <data name="btnInstallation_of_items.Text" xml:space="preserve">
+    <value>تركيب الأصناف</value>
+  </data>
+  <data name="btnUninstall_item.Location" type="System.Drawing.Point, System.Drawing">
+    <value>722, 457</value>
+  </data>
+  <data name="btnUninstall_item.Text" xml:space="preserve">
+    <value>فك تركيب صنف</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Location" type="System.Drawing.Point, System.Drawing">
+    <value>546, 457</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Text" xml:space="preserve">
+    <value>تجميد مواصفات صنف</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+</root>

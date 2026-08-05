@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 31.875" name="db">
+  <DataContextMoniker Name="/dbDataContext" />
+  <nestedChildShapes>
+    <classShape Id="cdb9a48d-e08b-4258-9c93-ad7a0389515c" absoluteBounds="3, 0.5, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/dbDataContext/CustomerAndSupplier" />
+      <nestedChildShapes>
+        <elementListCompartment Id="522301ce-41f0-472b-853a-e175b708e30a" absoluteBounds="3.015, 0.96, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0b957e72-14b9-421f-82ab-037ac4afd3da" absoluteBounds="5.375, 0.5, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/dbDataContext/Inventory" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a9cc43f4-7cc4-45bb-ae70-56748d4be6fc" absoluteBounds="5.39, 0.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6de5b27b-29a0-4b8e-a224-7fd60b12138d" absoluteBounds="0.5, 5.25, 2, 2.5401025390625">
+      <DataClassMoniker Name="/dbDataContext/UserTable" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cba1f0ae-1eb9-4d28-85da-7a79428bbbb2" absoluteBounds="0.51500000000000012, 5.71, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="944f457d-c5d3-4ac9-8919-60120e518faf" absoluteBounds="0.5, 2.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/dbDataContext/Pharma_Info" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8f367146-d1cd-47fe-9dd4-f6cb0a2f7908" absoluteBounds="0.51500000000000012, 3.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e50541d1-e914-4b11-9f92-cb054d5e461a" absoluteBounds="3, 5.5, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/dbDataContext/UnitsTable" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a9d93c9c-b653-4238-8837-689675addccd" absoluteBounds="3.0149999999999997, 5.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9a77f4f9-bd1a-47a5-b607-427415ef47b5" absoluteBounds="3, 7.375, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/dbDataContext/DrugManufacturer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9ee011ba-023a-46d7-8c2e-63b2512bb6d1" absoluteBounds="3.015, 7.8350000000000009, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2ff22030-efb4-47a6-af2d-de35be949e58" absoluteBounds="5.375, 6, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/dbDataContext/Country_Table" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f6a9e4ca-50fb-4139-89f6-8e6ac95ff89a" absoluteBounds="5.39, 6.4600000000000009, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8c456ebf-4abb-4b31-936a-85f292109912" absoluteBounds="5.375, 8.375, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/dbDataContext/Currency_tabel" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f8ce0e8b-2770-49e3-8112-096ed14698b0" absoluteBounds="5.39, 8.835, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0ab31506-5571-4c26-8358-93ab5e296033" absoluteBounds="3, 10.625, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/dbDataContext/DrugGroup" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2d319812-ec33-4c2c-a6b1-92c49ed811a8" absoluteBounds="3.015, 11.085, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="76a8bf7c-b58f-40a2-92a1-f84d935849c4" absoluteBounds="0.5, 8.375, 2, 1.9631982421875">
+      <DataClassMoniker Name="/dbDataContext/PharmaceuticalForm_table" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f6cfc4c5-9517-4876-9bbd-ab06e57725ce" absoluteBounds="0.51499999999999968, 8.835, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="97a4e450-ca49-419c-9193-f3acb109da1d" absoluteBounds="3, 13.375, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/dbDataContext/ColumnRowTable" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8cb11259-f1da-4805-83d2-0fdd723d2eb6" absoluteBounds="3.0149999999999997, 13.835, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="81ac5e7c-0db1-4ac6-815f-c7118f264e22" absoluteBounds="0.5, 10.875, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/ItemUnit" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7799707d-63f8-43bd-838b-f8a7fdbd4a68" absoluteBounds="0.51500000000000012, 11.335, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3baa613d-e23b-433d-832e-1203436ee1c7" absoluteBounds="5.375, 1.875, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/dbDataContext/Item" />
+      <nestedChildShapes>
+        <elementListCompartment Id="de2ff097-f984-473d-8864-784bb1f904c3" absoluteBounds="5.39, 2.335, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f64f22f5-a3ad-4582-8489-05fc9eea3d7a" absoluteBounds="5.375, 13.875, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/dbDataContext/Medicine_package" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9d8a2298-73f9-42ae-ba8e-bdfe41c5a153" absoluteBounds="5.39, 14.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1ac3608f-81e7-46fb-b193-ee251eb10f28" absoluteBounds="5.375, 16.25, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/dbDataContext/Pharmaceutical_strength" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1e87695b-7620-417a-bbda-1c2f40a26924" absoluteBounds="5.3900000000000006, 16.71, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7a87f3cd-76f5-40d5-8314-5d2a3d51af80" absoluteBounds="3, 15.375, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/dbDataContext/purchas_invoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="42c0b238-fb09-4720-b48b-48f07d670e15" absoluteBounds="3.015, 15.835, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c69f13f1-c3b1-4bce-b18f-bc0596b255cd" absoluteBounds="0.5, 18.25, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/dbDataContext/PH_Stock" />
+      <nestedChildShapes>
+        <elementListCompartment Id="83f17541-6b3e-4148-9825-0be1868dae51" absoluteBounds="0.51499999999999968, 18.71, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e4b4efae-1102-49ee-bf59-b0f58b0690e2" absoluteBounds="3, 19.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/dbDataContext/Journal_Entry" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5f39aa26-293e-484f-b805-d539f4112afe" absoluteBounds="3.0149999999999997, 19.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fec49fee-8e4a-41fe-91eb-e4f1b8bfec16" absoluteBounds="0.5, 20.75, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/dbDataContext/Journal_Detail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b38e93d6-b40f-4871-bf39-8f148351e689" absoluteBounds="0.51500000000000012, 21.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1bca6aef-abe3-4e8a-9065-63feb5cdc30d" absoluteBounds="0.5, 0.5, 2, 1.9631982421875">
+      <DataClassMoniker Name="/dbDataContext/Account" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2ce9a19d-ce1a-44da-aed0-25dfd82a80ec" absoluteBounds="0.51499999999999968, 0.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bf3a1bb2-64c2-4d70-a46e-a413da8715b2" absoluteBounds="0.625, 14.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/SupplierTable" />
+      <nestedChildShapes>
+        <elementListCompartment Id="73fc05ab-2bb6-414a-b0ed-b17b8d9d7049" absoluteBounds="0.63999999999999968, 14.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0ebaf430-a10c-4395-99ba-2503a333b183" absoluteBounds="3, 2.75, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/dbDataContext/Drawer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="345e14d6-8e36-41f8-866a-0f3d9b863eff" absoluteBounds="3.015, 3.21, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="92525f2c-f4ec-476b-9e37-162d20254ecc" absoluteBounds="5.375, 11.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/dbDataContext/Warehouse_tabel" />
+      <nestedChildShapes>
+        <elementListCompartment Id="48093bac-c9b0-4370-8904-5538f0cd29c3" absoluteBounds="5.39, 11.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5d025a2b-46bd-4a8b-89b2-07214d97a21c" absoluteBounds="5.375, 18.25, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/dbDataContext/purchase_invioce_detail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6a069c0c-c6bf-490b-9b46-376612a35097" absoluteBounds="5.39, 18.71, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2d2ce81f-08ce-4a71-8fa9-df3881a61e68" absoluteBounds="5.375, 21.375, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/dbDataContext/PurchaseReturnInvoiceDetail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d87bba4c-5a73-48cf-83b6-8d1677c9fe30" absoluteBounds="5.39, 21.835, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="998e22a8-ed15-4f00-9d08-67df3dcd7fe7" absoluteBounds="3, 21.25, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/PurchaseReturnInvoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="de08a5ba-9e83-4553-9e82-80a1b4977753" absoluteBounds="3.0149999999999997, 21.71, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="52cec9bd-80aa-4401-8347-578c91c1ff74" absoluteBounds="0.5, 23, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/Payment_voucher" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ab31674a-290a-4798-b012-01bbcb3f2b0a" absoluteBounds="0.51499999999999968, 23.46, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="159c772b-ae7c-4c7b-8931-1248639d2efd" absoluteBounds="3, 24.75, 2, 3.1170068359375">
+      <DataClassMoniker Name="/dbDataContext/CustomerTable" />
+      <nestedChildShapes>
+        <elementListCompartment Id="55a34ea0-d061-4b27-89e5-08313e22dd69" absoluteBounds="3.0149999999999997, 25.21, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="376fabf3-ece3-465e-9ca5-729b5478ddfd" absoluteBounds="5.375, 24.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/Sale_invoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c125dc8a-d711-433a-aa0f-62a7abba6232" absoluteBounds="5.39, 24.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f44d2453-ee9e-4e00-8e84-f864ba6344ae" absoluteBounds="0.5, 26.5, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/dbDataContext/sale_invoice_detail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8dc4a796-cb55-4c2e-b389-aa0e0fa6ceb2" absoluteBounds="0.51499999999999968, 26.96, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bfb8fb36-a6cd-40f2-af9a-b33f81846aa7" absoluteBounds="5.375, 28.375, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/Payment_recipt_voucher" />
+      <nestedChildShapes>
+        <elementListCompartment Id="475fa270-bc76-469c-bc66-fce7a3311587" absoluteBounds="5.39, 28.835, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a98070b9-b7d5-400d-80b2-e66974b53183" absoluteBounds="0.5, 29.125, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/dbDataContext/sales_Return_details_invoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a0214047-d91b-437e-acaa-557b14f10b2e" absoluteBounds="0.51499999999999968, 29.585, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="36a1ad53-8879-450d-9f08-98b813bb1617" absoluteBounds="3, 28.25, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/dbDataContext/SelasREturn_invoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ed1a6df8-153a-4e88-8cd9-225e6d6b3da7" absoluteBounds="3.0149999999999997, 28.71, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,2220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C981F8B3-A80B-4C10-9050-943D9D5BF3CC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>system_optemos</RootNamespace>
+    <AssemblyName>system_optemos</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu.Licensing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=f89b4760ba7dcb6b, processorArchitecture=MSIL">
+      <HintPath>packages\Bunifu.Licensing.6.0.4\lib\net472\Bunifu.Licensing.dll</HintPath>
+    </Reference>
+    <Reference Include="Bunifu.UI.WinForms, Version=0.0.0.0, Culture=neutral, PublicKeyToken=e8e24ccd28363fe9, processorArchitecture=MSIL">
+      <HintPath>packages\Bunifu.UI.WinForms.7.2.0\lib\net472\Bunifu.UI.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Bunifu.Utils, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Bunifu.Utils.1.0.5\lib\net45\Bunifu.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>packages\FontAwesome.Sharp.6.6.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.7.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.3719.77, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Web.WebView2.1.0.3719.77\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.3719.77, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Web.WebView2.1.0.3719.77\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.3719.77, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Web.WebView2.1.0.3719.77\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="QRCoder, Version=1.7.0.0, Culture=neutral, PublicKeyToken=c4ed5b9ae8358a28, processorArchitecture=MSIL">
+      <HintPath>packages\QRCoder.1.7.0\lib\net40\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=110.2.0.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>packages\RestSharp.110.2.0\lib\net471\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.CodeDom, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.CodeDom.8.0.0\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.7.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=7.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.7.0.2\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WinFormAnimation, Version=1.6.0.4, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>packages\WinFormAnimation.1.6.0.4\lib\net40\WinFormAnimation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AI\Forms\Components\CreditRiskControls.cs" />
+    <Compile Include="AI\Forms\CreditRiskForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\CreditRiskForm.Designer.cs">
+      <DependentUpon>CreditRiskForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\EDAForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\EDAForm.Designer.cs">
+      <DependentUpon>EDAForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\ExpiryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\ExpiryForm.Designer.cs">
+      <DependentUpon>ExpiryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\ForecastForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\ForecastForm.Designer.cs">
+      <DependentUpon>ForecastForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\Helpers\CreditFormHelper.cs" />
+    <Compile Include="AI\Forms\MainDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\MainDashboard.Designer.cs">
+      <DependentUpon>MainDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\MarketAnalysisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\MarketAnalysisForm.Designer.cs">
+      <DependentUpon>MarketAnalysisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Forms\Models\CreditViewModel.cs" />
+    <Compile Include="AI\Forms\PdfExporterHelper.cs" />
+    <Compile Include="AI\Forms\Services\CreditReportService.cs" />
+    <Compile Include="AI\Forms\StockForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI\Forms\StockForm.Designer.cs">
+      <DependentUpon>StockForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI\Helpers\Constants\HtmlColors.cs" />
+    <Compile Include="AI\Helpers\Core\HtmlBase.cs" />
+    <Compile Include="AI\Helpers\Financial\FinancialLossReport.cs" />
+    <Compile Include="AI\Helpers\HtmlGenerator.cs" />
+    <Compile Include="AI\Helpers\Reports\CreditParts\CreditChartHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\CreditParts\CreditKpiHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\CreditParts\CreditTableHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\CreditReport.cs" />
+    <Compile Include="AI\Helpers\Reports\EDAReport.cs" />
+    <Compile Include="AI\Helpers\Reports\ExpiryFinancialSection.cs" />
+    <Compile Include="AI\Helpers\Reports\ExpiryItemsSection.cs" />
+    <Compile Include="AI\Helpers\Reports\ExpiryReport.cs" />
+    <Compile Include="AI\Helpers\Reports\ExpiryRiskSection.cs" />
+    <Compile Include="AI\Helpers\Reports\ForecastParts\ForecastChartsHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\ForecastParts\ForecastKpiHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\ForecastReport.cs" />
+    <Compile Include="AI\Helpers\Reports\MarketParts\MarketChartsHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\MarketReport.cs" />
+    <Compile Include="AI\Helpers\Reports\StockoutParts\StockoutKpiHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\StockoutParts\StockoutTableHtml.cs" />
+    <Compile Include="AI\Helpers\Reports\StockoutReport.cs" />
+    <Compile Include="AI\Helpers\UIHelper.cs" />
+    <Compile Include="AI\Services\ApiService.cs" />
+    <Compile Include="Core\dailogShow\ForAllSave\DeleteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\DeleteForm.Designer.cs">
+      <DependentUpon>DeleteForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\falseMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\falseMessage.Designer.cs">
+      <DependentUpon>falseMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\ForAllTextBox\ForEmtyFeild.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\ForAllTextBox\ForEmtyFeild.Designer.cs">
+      <DependentUpon>ForEmtyFeild.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\ForAllTextBox\txtBoxCheck.cs" />
+    <Compile Include="Core\dailogShow\ForAllSave\OkSave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\OkSave.Designer.cs">
+      <DependentUpon>OkSave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\successfulDeleted.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForAllSave\successfulDeleted.Designer.cs">
+      <DependentUpon>successfulDeleted.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForSearch\Fmr_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Core\dailogShow\ForSearch\Fmr_Search.Designer.cs">
+      <DependentUpon>Fmr_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\important\Dal.cs" />
+    <Compile Include="Core\Service\EnableControl\EnableControl.cs" />
+    <Compile Include="Core\Service\MakeTextBoxNumber\GetNextNumberCode.cs" />
+    <Compile Include="Core\Service\MakeTextBoxNumber\MakeTextBoxNumber.cs" />
+    <Compile Include="Core\Service\ShowAllDailogWindow\ShowAllDailogWindow.cs" />
+    <Compile Include="Core\Unite\Template\Button3d.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Template\CircularProgressBarEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Template\Container3d.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Template\CustomLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Template\RJTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Template\RJTextBox.designer.cs">
+      <DependentUpon>RJTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\Unite\Template\SmoothGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Core\Unite\Theme\AppTheme.cs" />
+    <Compile Include="Core\Unite\Theme\DataGrideViewTheme.cs" />
+    <Compile Include="Core\Unite\Theme\ThemeApplier.cs" />
+    <Compile Include="Core\Unite\Theme\ThemeManager.cs" />
+    <Compile Include="DAL\db.cs">
+      <DependentUpon>db.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DAL\db.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>db.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Account_tree\Account_tree.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Account_tree\Account_tree.Designer.cs">
+      <DependentUpon>Account_tree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\BarcodeConfiguration\Barcode_Configuration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\BarcodeConfiguration\Barcode_Configuration.Designer.cs">
+      <DependentUpon>Barcode_Configuration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\BoxEncoding\coding_box.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\BoxEncoding\coding_box.Designer.cs">
+      <DependentUpon>coding_box.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\BoxEncoding\model\box_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\BoxEncoding\model\Model.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\CodingDegreesSupplier\coding_degrees_supplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CodingDegreesSupplier\coding_degrees_supplier.Designer.cs">
+      <DependentUpon>coding_degrees_supplier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CodingInventoryFile\Coding_Inventory_File.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CodingInventoryFile\Coding_Inventory_File.Designer.cs">
+      <DependentUpon>Coding_Inventory_File.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CodItemChronic\codItemChronic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CodItemChronic\codItemChronic.Designer.cs">
+      <DependentUpon>codItemChronic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\codSupplierGroupe\codSupplierGroupe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\codSupplierGroupe\codSupplierGroupe.designer.cs">
+      <DependentUpon>codSupplierGroupe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\column_setup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\column_setup.designer.cs">
+      <DependentUpon>column_setup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\model\ColumnRow_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\row_encode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\row_encode.designer.cs">
+      <DependentUpon>row_encode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CountryEncoding\country_coding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CountryEncoding\country_coding.Designer.cs">
+      <DependentUpon>country_coding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CountryEncoding\Model\Country_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\CustomerEncoding\codingCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CustomerEncoding\codingCustomer.Designer.cs">
+      <DependentUpon>codingCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\CustomerEncoding\Model\customer_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\CustomerEncoding\Model\Model.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\DosageEncoding\dosageCoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DosageEncoding\dosageCoding.Designer.cs">
+      <DependentUpon>dosageCoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DosageEncoding\Model\DosageCoding_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugGroupEncoding\Drug_Group_Coding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugGroupEncoding\Drug_Group_Coding.Designer.cs">
+      <DependentUpon>Drug_Group_Coding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugGroupEncoding\Model\DrugGroup_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugManufacturers\Drug_Manufacturers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugManufacturers\Drug_Manufacturers.Designer.cs">
+      <DependentUpon>Drug_Manufacturers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\DrugManufacturers\Model\DrugManufacturers_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EffectiveMaterials\EffectiveMaterials.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EffectiveMaterials\EffectiveMaterials.Designer.cs">
+      <DependentUpon>EffectiveMaterials.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\adjusting_the_percentage_increase_insellings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\adjusting_the_percentage_increase_insellings.Designer.cs">
+      <DependentUpon>adjusting_the_percentage_increase_insellings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.Designer.cs">
+      <DependentUpon>codingItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\edite_price.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\edite_price.Designer.cs">
+      <DependentUpon>edite_price.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\AllFunactionForitem.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\ItemEncoding_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\model.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\report\itemReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>itemReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\report\item_report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\report\item_report.Designer.cs">
+      <DependentUpon>item_report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingMoney\coinsCoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingMoney\coinsCoding.Designer.cs">
+      <DependentUpon>coinsCoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingMoney\Model\Currency_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\Suplier_report1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Suplier_report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\suplier_report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\suplier_report.Designer.cs">
+      <DependentUpon>suplier_report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\Supplier_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\supplier_incoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\supplier_incoding.Designer.cs">
+      <DependentUpon>supplier_incoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ExpiryPeriodEncoding\Expiry_Period_Encoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ExpiryPeriodEncoding\Expiry_Period_Encoding.Designer.cs">
+      <DependentUpon>Expiry_Period_Encoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ItemDiscounts\discountsItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ItemDiscounts\discountsItem.Designer.cs">
+      <DependentUpon>discountsItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ItemSettingEncoding\stettingItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ItemSettingEncoding\stettingItems.Designer.cs">
+      <DependentUpon>stettingItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Medicine_package\Medicine_package.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Medicine_package\Medicine_package.Designer.cs">
+      <DependentUpon>Medicine_package.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Medicine_package\Model\Medicine_package_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\model.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\Pharmaceutical_strength\Pharmaceutical_strength.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Pharmaceutical_strength\Pharmaceutical_strength.Designer.cs">
+      <DependentUpon>Pharmaceutical_strength.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\Pharmaceutical_strength\Model\Pharmaceutical_strength_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\QualityEncoding\Quality_Encoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\QualityEncoding\Quality_Encoding.Designer.cs">
+      <DependentUpon>Quality_Encoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ReasonsForReturn\coding_Cause_theReturn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\ReasonsForReturn\coding_Cause_theReturn.Designer.cs">
+      <DependentUpon>coding_Cause_theReturn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\UnitsMeasure\Model\Unitesa.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\UnitsMeasure\unitsMeasure.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\UnitsMeasure\unitsMeasure.Designer.cs">
+      <DependentUpon>unitsMeasure.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\WarehouseEncoding\model\warehouse_DB.cs" />
+    <Compile Include="Feature\Encoding\View\dailogForm\WarehouseEncoding\Warehouse_Coding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\dailogForm\WarehouseEncoding\Warehouse_Coding.Designer.cs">
+      <DependentUpon>Warehouse_Coding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\PanelEncoding\EncodingPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Encoding\View\PanelEncoding\EncodingPanel.Designer.cs">
+      <DependentUpon>EncodingPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Encoding\view_model\theme\encodingTheme.cs" />
+    <Compile Include="Feature\Home\Presentation\view\ControlPanelHome\ControlPanelHomeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Home\Presentation\view\ControlPanelHome\ControlPanelHomeScreen.Designer.cs">
+      <DependentUpon>ControlPanelHomeScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Home\Presentation\view\HomeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Home\Presentation\view\HomeScreen.Designer.cs">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core\Service\showPanel\ShowFormInPanel.cs" />
+    <Compile Include="Feature\Home\Presentation\view_model\slidingMenu\slidingPanel.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Branch_Inward_ransfer\Branch_Inward_ransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Branch_Inward_ransfer\Branch_Inward_ransfer.Designer.cs">
+      <DependentUpon>Branch_Inward_ransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\cost_adjustment\cost_adjustment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\cost_adjustment\cost_adjustment.Designer.cs">
+      <DependentUpon>cost_adjustment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Damaged_items_entry\Damaged items entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Damaged_items_entry\Damaged items entry.Designer.cs">
+      <DependentUpon>Damaged items entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Expired_Items_Entry_Screen\Expired_Items_Entry_Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Expired_Items_Entry_Screen\Expired_Items_Entry_Screen.Designer.cs">
+      <DependentUpon>Expired_Items_Entry_Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Free_billing_screen\Free_billing_screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Free_billing_screen\Free_billing_screen.Designer.cs">
+      <DependentUpon>Free_billing_screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer\inter_branch_transfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer\inter_branch_transfer.Designer.cs">
+      <DependentUpon>inter_branch_transfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer_Order\inter_branch_transfer_Order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer_Order\inter_branch_transfer_Order.Designer.cs">
+      <DependentUpon>inter_branch_transfer_Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InventoryCount\InventoryCount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InventoryCount\InventoryCount.Designer.cs">
+      <DependentUpon>InventoryCount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_adjustments\inventory_adjustments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_adjustments\inventory_adjustments.Designer.cs">
+      <DependentUpon>inventory_adjustments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_inward_transfer\inventory_inward_transfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_inward_transfer\inventory_inward_transfer.Designer.cs">
+      <DependentUpon>inventory_inward_transfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_outward_transfer\inventory_outward_transfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_outward_transfer\inventory_outward_transfer.Designer.cs">
+      <DependentUpon>inventory_outward_transfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\InvoicePrint.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>InvoicePrint.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\invoicePrinter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\invoicePrinter.Designer.cs">
+      <DependentUpon>invoicePrinter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoiceSearch\model\SearchpurchaseInvoice_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoiceSearch\SearchInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoiceSearch\SearchInvoice.Designer.cs">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePurchase.Designer.cs">
+      <DependentUpon>InvoicePurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\ItemSearch\ItemSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\ItemSearch\ItemSearch.Designer.cs">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\ItemSearch\model\searchItems_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Modle\dateTimePickerForCell.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Modle\FunactionForPurchaseInvoice.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Modle\FunctionForSearch.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Modle\invoice_purchase_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Modle\model.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Model\functionSale.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Model\SaleModel.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Model\sales_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\batch\model\selectedBatch_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\batch\SelectedBatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\batch\SelectedBatch.Designer.cs">
+      <DependentUpon>SelectedBatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\ItemSearch\ItemSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\ItemSearch\ItemSearch.Designer.cs">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\ItemSearch\model\searchItems_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\SearchInvoice\Model\searchSaleInvoce.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\SearchInvoice\SearchInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\SearchInvoice\SearchInvoice.Designer.cs">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Model\Funaction\FunactionForReturnPuarchas.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\GetInvoice\PurchasData_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\InvoiceReturnSearch\InvoiceReturnSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\InvoiceReturnSearch\InvoiceReturnSearch.Designer.cs">
+      <DependentUpon>InvoiceReturnSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\InvoiceReturnSearch\model\SearchpurchaseInvoiceReturn_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\ItemSearch\ItemSearchRE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\ItemSearch\ItemSearchRE.Designer.cs">
+      <DependentUpon>ItemSearchRE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\ItemSearch\model\searchItems_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Model\Funaction\FunactionForSearch.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\GetInvoice\GetInvoiceData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\GetInvoice\GetInvoiceData.Designer.cs">
+      <DependentUpon>GetInvoiceData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Remaining_quantities\Model\Remaining_quantities_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Remaining_quantities\Remaining_quantities.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Remaining_quantities\Remaining_quantities.designer.cs">
+      <DependentUpon>Remaining_quantities.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\unitSearch\unitSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\unitSearch\unitSearch.Designer.cs">
+      <DependentUpon>unitSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\unitSearch\UnitSearch_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\invoiceSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\invoiceSales.Designer.cs">
+      <DependentUpon>invoiceSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_Composition\Item_Composition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_Composition\Item_Composition.Designer.cs">
+      <DependentUpon>Item_Composition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_De_composition_Disassembly\Item_De_composition_Disassembly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_De_composition_Disassembly\Item_De_composition_Disassembly.Designer.cs">
+      <DependentUpon>Item_De_composition_Disassembly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\NewOrder\NewOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\NewOrder\NewOrder.Designer.cs">
+      <DependentUpon>NewOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\openingBalancesItems\openingBalancesItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\openingBalancesItems\openingBalancesItems.Designer.cs">
+      <DependentUpon>openingBalancesItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Model\purchase_returns_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Model\ruturn_model.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\purchase_returns.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\purchase_returns.Designer.cs">
+      <DependentUpon>purchase_returns.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\quotation_price_offer\quotation_price_offer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\quotation_price_offer\quotation_price_offer.Designer.cs">
+      <DependentUpon>quotation_price_offer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\Model\returnSalesModel.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\Model\returnSales_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SalesReturns.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SalesReturns.Designer.cs">
+      <DependentUpon>SalesReturns.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SearchCustomerInvoice\customerInvoiceSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SearchCustomerInvoice\customerInvoiceSearch.Designer.cs">
+      <DependentUpon>customerInvoiceSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SearchCustomerInvoice\SearchCustomerInvoice_DB.cs" />
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorOrder\StorOrder_Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorOrder\StorOrder_Screen.Designer.cs">
+      <DependentUpon>StorOrder_Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorSupplyOrder\StorSupplyOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorSupplyOrder\StorSupplyOrder.Designer.cs">
+      <DependentUpon>StorSupplyOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\TransBetweenWerhouse\TransBetweenWerhouse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\dailogForm\TransBetweenWerhouse\TransBetweenWerhouse.Designer.cs">
+      <DependentUpon>TransBetweenWerhouse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\InventoryOperationsPanel\Inventory_operations_pamel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\InventoryOperations\Presentation\view\InventoryOperationsPanel\Inventory_operations_pamel.Designer.cs">
+      <DependentUpon>Inventory_operations_pamel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\LoginScreen\LoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\LoginScreen\LoginScreen.Designer.cs">
+      <DependentUpon>LoginScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\LoginScreen\model\GrantingPermissions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\LoginScreen\model\GrantingPermissions.Designer.cs">
+      <DependentUpon>GrantingPermissions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\LoginScreen\model\LoginDB.cs" />
+    <Compile Include="Feature\LoginScreen\Presentation\view\splashView\SplashView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\LoginScreen\Presentation\view\splashView\SplashView.Designer.cs">
+      <DependentUpon>SplashView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\Model\model.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\Model\Payment_reciptvoucher_DB.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\payment_Reciot_voucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\payment_Reciot_voucher.designer.cs">
+      <DependentUpon>payment_Reciot_voucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\Model\customerSearch_DB.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\CustomerSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\CustomerSearch.Designer.cs">
+      <DependentUpon>CustomerSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\Model\model.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\Model\Payment_voucher_DB.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\payment_voucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\payment_voucher.designer.cs">
+      <DependentUpon>payment_voucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\Model\SupplierSearch_DB.cs" />
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\SupplierSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\SupplierSearch.Designer.cs">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\MonyOperation\MonyOperationPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\MonyOperation\Presentation\view\MonyOperation\MonyOperationPanel.Designer.cs">
+      <DependentUpon>MonyOperationPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\CustomerReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CustomerReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\CustomerReportAcount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\CustomerReportAcount.Designer.cs">
+      <DependentUpon>CustomerReportAcount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\Model\CustomerDS.cs">
+      <DependentUpon>CustomerDS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\Model\CustomerDS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CustomerDS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\customer\Model\CustomerReport_DB.cs" />
+    <Compile Include="Feature\Report\view\dailogForm\supplier\Model\SupplierDS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SupplierDS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\supplier\Model\SupplierReport_DB.cs" />
+    <Compile Include="Feature\Report\view\dailogForm\supplier\SupplierReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\supplier\SupplierReport.Designer.cs">
+      <DependentUpon>SupplierReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Report\view\dailogForm\supplier\SupplierReportAcounting.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SupplierReportAcounting.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Feature\Report\view\ReportPanel\ReportPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Report\view\ReportPanel\ReportPanel.Designer.cs">
+      <DependentUpon>ReportPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Settings\Presentation\view\SettingPanel\settingPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\Settings\Presentation\view\SettingPanel\settingPanel.Designer.cs">
+      <DependentUpon>settingPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\Settings\Presentation\view_model\LanAndThemFunaction.cs" />
+    <Compile Include="Feature\SystemManagement\view\dailogForm\System_Initialization\Model\AllFunaction.cs" />
+    <Compile Include="Feature\SystemManagement\view\dailogForm\System_Initialization\Model\System_Initialization_DB.cs" />
+    <Compile Include="Feature\SystemManagement\view\dailogForm\System_Initialization\System_Initialization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\System_Initialization\System_Initialization.Designer.cs">
+      <DependentUpon>System_Initialization.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Control_User_Valied.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Control_User_Valied.Designer.cs">
+      <DependentUpon>Control_User_Valied.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\EditPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\EditPassword.Designer.cs">
+      <DependentUpon>EditPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\ALl_funaction_for_user.cs" />
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\No_match.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\No_match.Designer.cs">
+      <DependentUpon>No_match.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\UserDB.cs" />
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\UserManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\dailogForm\UserManagement\UserManagement.Designer.cs">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\panelManagement\Management_System.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feature\SystemManagement\view\panelManagement\Management_System.Designer.cs">
+      <DependentUpon>Management_System.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <EmbeddedResource Include="AI\Forms\CreditRiskForm.resx">
+      <DependentUpon>CreditRiskForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Forms\EDAForm.resx">
+      <DependentUpon>EDAForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Forms\ExpiryForm.resx">
+      <DependentUpon>ExpiryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI\Forms\StockForm.resx">
+      <DependentUpon>StockForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\DeleteForm.ar.resx">
+      <DependentUpon>DeleteForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\DeleteForm.resx">
+      <DependentUpon>DeleteForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\falseMessage.aa.resx">
+      <DependentUpon>falseMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\falseMessage.ar.resx">
+      <DependentUpon>falseMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\falseMessage.resx">
+      <DependentUpon>falseMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\ForAllTextBox\ForEmtyFeild.ar.resx">
+      <DependentUpon>ForEmtyFeild.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\ForAllTextBox\ForEmtyFeild.resx">
+      <DependentUpon>ForEmtyFeild.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\OkSave.ar.resx">
+      <DependentUpon>OkSave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\OkSave.resx">
+      <DependentUpon>OkSave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\successfulDeleted.ar.resx">
+      <DependentUpon>successfulDeleted.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForAllSave\successfulDeleted.resx">
+      <DependentUpon>successfulDeleted.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForSearch\Fmr_Search.ar.resx">
+      <DependentUpon>Fmr_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\dailogShow\ForSearch\Fmr_Search.resx">
+      <DependentUpon>Fmr_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Core\Unite\Template\RJTextBox.resx">
+      <DependentUpon>RJTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Account_tree\Account_tree.ar.resx">
+      <DependentUpon>Account_tree.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Account_tree\Account_tree.resx">
+      <DependentUpon>Account_tree.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\BarcodeConfiguration\Barcode_Configuration.ar.resx">
+      <DependentUpon>Barcode_Configuration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\BarcodeConfiguration\Barcode_Configuration.resx">
+      <DependentUpon>Barcode_Configuration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\BoxEncoding\coding_box.ar.resx">
+      <DependentUpon>coding_box.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\BoxEncoding\coding_box.resx">
+      <DependentUpon>coding_box.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodingDegreesSupplier\coding_degrees_supplier.ar.resx">
+      <DependentUpon>coding_degrees_supplier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodingDegreesSupplier\coding_degrees_supplier.resx">
+      <DependentUpon>coding_degrees_supplier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodingInventoryFile\Coding_Inventory_File.ar.resx">
+      <DependentUpon>Coding_Inventory_File.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodingInventoryFile\Coding_Inventory_File.resx">
+      <DependentUpon>Coding_Inventory_File.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodItemChronic\codItemChronic.aa.resx">
+      <DependentUpon>codItemChronic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodItemChronic\codItemChronic.ar.resx">
+      <DependentUpon>codItemChronic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CodItemChronic\codItemChronic.resx">
+      <DependentUpon>codItemChronic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\codSupplierGroupe\codSupplierGroupe.ar.resx">
+      <DependentUpon>codSupplierGroupe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\codSupplierGroupe\codSupplierGroupe.resx">
+      <DependentUpon>codSupplierGroupe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\column_setup.ar.resx">
+      <DependentUpon>column_setup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\column_setup.resx">
+      <DependentUpon>column_setup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\row_encode.ar.resx">
+      <DependentUpon>row_encode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ColumnRowSetup\row_encode.resx">
+      <DependentUpon>row_encode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CountryEncoding\country_coding.ar.resx">
+      <DependentUpon>country_coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CountryEncoding\country_coding.resx">
+      <DependentUpon>country_coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CustomerEncoding\codingCustomer.ar.resx">
+      <DependentUpon>codingCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\CustomerEncoding\codingCustomer.resx">
+      <DependentUpon>codingCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DosageEncoding\dosageCoding.am-ET.resx">
+      <DependentUpon>dosageCoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DosageEncoding\dosageCoding.ar.resx">
+      <DependentUpon>dosageCoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DosageEncoding\dosageCoding.resx">
+      <DependentUpon>dosageCoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DrugGroupEncoding\Drug_Group_Coding.ar.resx">
+      <DependentUpon>Drug_Group_Coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DrugGroupEncoding\Drug_Group_Coding.resx">
+      <DependentUpon>Drug_Group_Coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DrugManufacturers\Drug_Manufacturers.ar.resx">
+      <DependentUpon>Drug_Manufacturers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\DrugManufacturers\Drug_Manufacturers.resx">
+      <DependentUpon>Drug_Manufacturers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EffectiveMaterials\EffectiveMaterials.ar.resx">
+      <DependentUpon>EffectiveMaterials.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EffectiveMaterials\EffectiveMaterials.resx">
+      <DependentUpon>EffectiveMaterials.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\adjusting_the_percentage_increase_insellings.ar.resx">
+      <DependentUpon>adjusting_the_percentage_increase_insellings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\adjusting_the_percentage_increase_insellings.resx">
+      <DependentUpon>adjusting_the_percentage_increase_insellings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.am-ET.resx">
+      <DependentUpon>codingItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.ar-DZ.resx">
+      <DependentUpon>codingItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.ar.resx">
+      <DependentUpon>codingItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\codingItem.resx">
+      <DependentUpon>codingItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\edite_price.ar.resx">
+      <DependentUpon>edite_price.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\edite_price.dje-NE.resx">
+      <DependentUpon>edite_price.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\edite_price.resx">
+      <DependentUpon>edite_price.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\report\itemReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>itemReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingItems\Model\report\item_report.resx">
+      <DependentUpon>item_report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingMoney\coinsCoding.ar.resx">
+      <DependentUpon>coinsCoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingMoney\coinsCoding.resx">
+      <DependentUpon>coinsCoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\Suplier_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Suplier_report1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\suplier_report.ar.resx">
+      <DependentUpon>suplier_report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\Model\report\suplier_report.resx">
+      <DependentUpon>suplier_report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\supplier_incoding.ar.resx">
+      <DependentUpon>supplier_incoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\EncodingSupplierFile\supplier_incoding.resx">
+      <DependentUpon>supplier_incoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ExpiryPeriodEncoding\Expiry_Period_Encoding.ar.resx">
+      <DependentUpon>Expiry_Period_Encoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ExpiryPeriodEncoding\Expiry_Period_Encoding.resx">
+      <DependentUpon>Expiry_Period_Encoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ItemDiscounts\discountsItem.ar.resx">
+      <DependentUpon>discountsItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ItemDiscounts\discountsItem.resx">
+      <DependentUpon>discountsItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ItemSettingEncoding\stettingItems.ar.resx">
+      <DependentUpon>stettingItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ItemSettingEncoding\stettingItems.resx">
+      <DependentUpon>stettingItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Medicine_package\Medicine_package.ar.resx">
+      <DependentUpon>Medicine_package.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Medicine_package\Medicine_package.resx">
+      <DependentUpon>Medicine_package.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Pharmaceutical_strength\Pharmaceutical_strength.ar.resx">
+      <DependentUpon>Pharmaceutical_strength.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\Pharmaceutical_strength\Pharmaceutical_strength.resx">
+      <DependentUpon>Pharmaceutical_strength.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\QualityEncoding\Quality_Encoding.ar.resx">
+      <DependentUpon>Quality_Encoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\QualityEncoding\Quality_Encoding.resx">
+      <DependentUpon>Quality_Encoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ReasonsForReturn\coding_Cause_theReturn.ar.resx">
+      <DependentUpon>coding_Cause_theReturn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\ReasonsForReturn\coding_Cause_theReturn.resx">
+      <DependentUpon>coding_Cause_theReturn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\UnitsMeasure\unitsMeasure.ar.resx">
+      <DependentUpon>unitsMeasure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\UnitsMeasure\unitsMeasure.resx">
+      <DependentUpon>unitsMeasure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\WarehouseEncoding\Warehouse_Coding.ar.resx">
+      <DependentUpon>Warehouse_Coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\dailogForm\WarehouseEncoding\Warehouse_Coding.resx">
+      <DependentUpon>Warehouse_Coding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\PanelEncoding\EncodingPanel.am-ET.resx">
+      <DependentUpon>EncodingPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\PanelEncoding\EncodingPanel.ar.resx">
+      <DependentUpon>EncodingPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Encoding\View\PanelEncoding\EncodingPanel.resx">
+      <DependentUpon>EncodingPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Home\Presentation\view\ControlPanelHome\ControlPanelHomeScreen.ar.resx">
+      <DependentUpon>ControlPanelHomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Home\Presentation\view\ControlPanelHome\ControlPanelHomeScreen.resx">
+      <DependentUpon>ControlPanelHomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Home\Presentation\view\HomeScreen.ar.resx">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Home\Presentation\view\HomeScreen.resx">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Branch_Inward_ransfer\Branch_Inward_ransfer.ar.resx">
+      <DependentUpon>Branch_Inward_ransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Branch_Inward_ransfer\Branch_Inward_ransfer.resx">
+      <DependentUpon>Branch_Inward_ransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\cost_adjustment\cost_adjustment.ar.resx">
+      <DependentUpon>cost_adjustment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\cost_adjustment\cost_adjustment.resx">
+      <DependentUpon>cost_adjustment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Damaged_items_entry\Damaged items entry.ar.resx">
+      <DependentUpon>Damaged items entry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Damaged_items_entry\Damaged items entry.resx">
+      <DependentUpon>Damaged items entry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Expired_Items_Entry_Screen\Expired_Items_Entry_Screen.ar.resx">
+      <DependentUpon>Expired_Items_Entry_Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Expired_Items_Entry_Screen\Expired_Items_Entry_Screen.resx">
+      <DependentUpon>Expired_Items_Entry_Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Free_billing_screen\Free_billing_screen.aa-ER.resx">
+      <DependentUpon>Free_billing_screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Free_billing_screen\Free_billing_screen.ar.resx">
+      <DependentUpon>Free_billing_screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Free_billing_screen\Free_billing_screen.resx">
+      <DependentUpon>Free_billing_screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer\inter_branch_transfer.ar.resx">
+      <DependentUpon>inter_branch_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer\inter_branch_transfer.resx">
+      <DependentUpon>inter_branch_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer_Order\inter_branch_transfer_Order.ar.resx">
+      <DependentUpon>inter_branch_transfer_Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inter_branch_transfer_Order\inter_branch_transfer_Order.resx">
+      <DependentUpon>inter_branch_transfer_Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InventoryCount\InventoryCount.ar.resx">
+      <DependentUpon>InventoryCount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InventoryCount\InventoryCount.resx">
+      <DependentUpon>InventoryCount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_adjustments\inventory_adjustments.ar.resx">
+      <DependentUpon>inventory_adjustments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_adjustments\inventory_adjustments.resx">
+      <DependentUpon>inventory_adjustments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_inward_transfer\inventory_inward_transfer.ar.resx">
+      <DependentUpon>inventory_inward_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_inward_transfer\inventory_inward_transfer.resx">
+      <DependentUpon>inventory_inward_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_outward_transfer\inventory_outward_transfer.ar-DJ.resx">
+      <DependentUpon>inventory_outward_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_outward_transfer\inventory_outward_transfer.ar.resx">
+      <DependentUpon>inventory_outward_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\inventory_outward_transfer\inventory_outward_transfer.resx">
+      <DependentUpon>inventory_outward_transfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\InvoicePrint.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>InvoicePrint.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\invoicePrinter.ar.resx">
+      <DependentUpon>invoicePrinter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePrinter\invoicePrinter.resx">
+      <DependentUpon>invoicePrinter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoiceSearch\SearchInvoice.ar.resx">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoiceSearch\SearchInvoice.resx">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePurchase.ar.resx">
+      <DependentUpon>InvoicePurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\InvoicePurchase.resx">
+      <DependentUpon>InvoicePurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\ItemSearch\ItemSearch.ar.resx">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\ItemSearch\ItemSearch.resx">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\batch\SelectedBatch.ar.resx">
+      <DependentUpon>SelectedBatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\batch\SelectedBatch.resx">
+      <DependentUpon>SelectedBatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\ItemSearch\ItemSearch.ar.resx">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\ItemSearch\ItemSearch.resx">
+      <DependentUpon>ItemSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\SearchInvoice\SearchInvoice.ar.resx">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\Search\SearchInvoice\SearchInvoice.resx">
+      <DependentUpon>SearchInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\GetInvoice\GetInvoiceData.ar.resx">
+      <DependentUpon>GetInvoiceData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\GetInvoice\GetInvoiceData.resx">
+      <DependentUpon>GetInvoiceData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Remaining_quantities\Remaining_quantities.ar.resx">
+      <DependentUpon>Remaining_quantities.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\Remaining_quantities\Remaining_quantities.resx">
+      <DependentUpon>Remaining_quantities.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\unitSearch\unitSearch.ar.resx">
+      <DependentUpon>unitSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\InvoicePurchase\unitSearch\unitSearch.resx">
+      <DependentUpon>unitSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\invoiceSales.ar.resx">
+      <DependentUpon>invoiceSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\invoiceSales\invoiceSales.resx">
+      <DependentUpon>invoiceSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_Composition\Item_Composition.ar.resx">
+      <DependentUpon>Item_Composition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_Composition\Item_Composition.resx">
+      <DependentUpon>Item_Composition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_De_composition_Disassembly\Item_De_composition_Disassembly.ar.resx">
+      <DependentUpon>Item_De_composition_Disassembly.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\Item_De_composition_Disassembly\Item_De_composition_Disassembly.resx">
+      <DependentUpon>Item_De_composition_Disassembly.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\NewOrder\NewOrder.aa-ET.resx">
+      <DependentUpon>NewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\NewOrder\NewOrder.ar.resx">
+      <DependentUpon>NewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\NewOrder\NewOrder.resx">
+      <DependentUpon>NewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\openingBalancesItems\openingBalancesItems.ar.resx">
+      <DependentUpon>openingBalancesItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\openingBalancesItems\openingBalancesItems.resx">
+      <DependentUpon>openingBalancesItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\InvoiceReturnSearch\InvoiceReturnSearch.ar.resx">
+      <DependentUpon>InvoiceReturnSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\InvoiceReturnSearch\InvoiceReturnSearch.resx">
+      <DependentUpon>InvoiceReturnSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\ItemSearch\ItemSearchRE.ar.resx">
+      <DependentUpon>ItemSearchRE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\Search\ItemSearch\ItemSearchRE.resx">
+      <DependentUpon>ItemSearchRE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\purchase_returns.ar.resx">
+      <DependentUpon>purchase_returns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\purchase_returns\purchase_returns.resx">
+      <DependentUpon>purchase_returns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\quotation_price_offer\quotation_price_offer.ar.resx">
+      <DependentUpon>quotation_price_offer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\quotation_price_offer\quotation_price_offer.resx">
+      <DependentUpon>quotation_price_offer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SalesReturns.ar.resx">
+      <DependentUpon>SalesReturns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SalesReturns.resx">
+      <DependentUpon>SalesReturns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SearchCustomerInvoice\customerInvoiceSearch.ar.resx">
+      <DependentUpon>customerInvoiceSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\SalesReturns\SearchCustomerInvoice\customerInvoiceSearch.resx">
+      <DependentUpon>customerInvoiceSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorOrder\StorOrder_Screen.ar.resx">
+      <DependentUpon>StorOrder_Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorOrder\StorOrder_Screen.resx">
+      <DependentUpon>StorOrder_Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorSupplyOrder\StorSupplyOrder.ar.resx">
+      <DependentUpon>StorSupplyOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\StorSupplyOrder\StorSupplyOrder.resx">
+      <DependentUpon>StorSupplyOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\TransBetweenWerhouse\TransBetweenWerhouse.ar.resx">
+      <DependentUpon>TransBetweenWerhouse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\dailogForm\TransBetweenWerhouse\TransBetweenWerhouse.resx">
+      <DependentUpon>TransBetweenWerhouse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\InventoryOperationsPanel\Inventory_operations_pamel.ar.resx">
+      <DependentUpon>Inventory_operations_pamel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\InventoryOperations\Presentation\view\InventoryOperationsPanel\Inventory_operations_pamel.resx">
+      <DependentUpon>Inventory_operations_pamel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\LoginScreen\LoginScreen.ar.resx">
+      <DependentUpon>LoginScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\LoginScreen\LoginScreen.resx">
+      <DependentUpon>LoginScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\LoginScreen\model\GrantingPermissions.ar.resx">
+      <DependentUpon>GrantingPermissions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\LoginScreen\model\GrantingPermissions.resx">
+      <DependentUpon>GrantingPermissions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\splashView\SplashView.ar.resx">
+      <DependentUpon>SplashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\LoginScreen\Presentation\view\splashView\SplashView.resx">
+      <DependentUpon>SplashView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\payment_Reciot_voucher.ar.resx">
+      <DependentUpon>payment_Reciot_voucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\payment_Reciot_voucher.resx">
+      <DependentUpon>payment_Reciot_voucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\CustomerSearch.ar-DZ.resx">
+      <DependentUpon>CustomerSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\CustomerSearch.ar.resx">
+      <DependentUpon>CustomerSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_reciptVoucher\CustomerSearch1\CustomerSearch.resx">
+      <DependentUpon>CustomerSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\payment_voucher.ar.resx">
+      <DependentUpon>payment_voucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\payment_voucher.resx">
+      <DependentUpon>payment_voucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\SupplierSearch.ar-DZ.resx">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\SupplierSearch.ar.resx">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\dailogForm\Payment_voucher\SupplierSearch\SupplierSearch.resx">
+      <DependentUpon>SupplierSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\MonyOperation\MonyOperationPanel.ar-DZ.resx">
+      <DependentUpon>MonyOperationPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\MonyOperation\MonyOperationPanel.ar.resx">
+      <DependentUpon>MonyOperationPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\MonyOperation\Presentation\view\MonyOperation\MonyOperationPanel.resx">
+      <DependentUpon>MonyOperationPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\customer\CustomerReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CustomerReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\customer\CustomerReportAcount.ar.resx">
+      <DependentUpon>CustomerReportAcount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\customer\CustomerReportAcount.resx">
+      <DependentUpon>CustomerReportAcount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\supplier\SupplierReport.ar.resx">
+      <DependentUpon>SupplierReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\supplier\SupplierReport.resx">
+      <DependentUpon>SupplierReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\dailogForm\supplier\SupplierReportAcounting.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SupplierReportAcounting.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\ReportPanel\ReportPanel.ar.resx">
+      <DependentUpon>ReportPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Report\view\ReportPanel\ReportPanel.resx">
+      <DependentUpon>ReportPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Settings\Presentation\view\SettingPanel\settingPanel.ar.resx">
+      <DependentUpon>settingPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\Settings\Presentation\view\SettingPanel\settingPanel.resx">
+      <DependentUpon>settingPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\System_Initialization\System_Initialization.ar.resx">
+      <DependentUpon>System_Initialization.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\System_Initialization\System_Initialization.resx">
+      <DependentUpon>System_Initialization.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\Control_User_Valied.ar.resx">
+      <DependentUpon>Control_User_Valied.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\Control_User_Valied.resx">
+      <DependentUpon>Control_User_Valied.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\EditPassword.ar.resx">
+      <DependentUpon>EditPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\EditPassword.resx">
+      <DependentUpon>EditPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\No_match.ar.resx">
+      <DependentUpon>No_match.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\Model\No_match.resx">
+      <DependentUpon>No_match.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\UserManagement.am-ET.resx">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\UserManagement.ar.resx">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\dailogForm\UserManagement\UserManagement.resx">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\panelManagement\Management_System.ar.resx">
+      <DependentUpon>Management_System.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feature\SystemManagement\view\panelManagement\Management_System.resx">
+      <DependentUpon>Management_System.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="DAL\db.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>db.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DAL\db.dbml.layout">
+      <DependentUpon>db.dbml</DependentUpon>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\customer\Model\CustomerDS.xsc">
+      <DependentUpon>CustomerDS.xsd</DependentUpon>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\customer\Model\CustomerDS.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CustomerDS.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\customer\Model\CustomerDS.xss">
+      <DependentUpon>CustomerDS.xsd</DependentUpon>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\supplier\Model\SupplierDS.xsc">
+      <DependentUpon>SupplierDS.xsd</DependentUpon>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\supplier\Model\SupplierDS.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SupplierDS.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Feature\Report\view\dailogForm\supplier\Model\SupplierDS.xss">
+      <DependentUpon>SupplierDS.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Feature\InventoryOperations\Presentation\view_model\" />
+    <Folder Include="Feature\LoginScreen\Presentation\view_model\" />
+    <Folder Include="Feature\MonyOperation\Presentation\view_model\" />
+    <Folder Include="Feature\Report\view_model\" />
+    <Folder Include="Feature\SystemManagement\view_model\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762645816871.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762645816888.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762645816906.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646179312.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646179329.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646179347.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646808501.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646808521.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646808540.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1762646808558.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\theme.json" />
+    <None Include="Resources\٢٠٢٥١١٠٣_٢٣٠٠٢٢.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\٢٠٢٥١١٠٤_١٨٢٤٣٣.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\attach.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backgroundiage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\balance_eq.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\barcode.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boxes_setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chat2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\column.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\countries.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\country.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cross_date.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\customer-file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\discounts.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doctor.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dollar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\drug.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finance-blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finance-mony.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-column-60.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-column-64 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-insert-row-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pharma-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventory.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\items.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medical.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicine_doing.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicine_group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu-white.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\microphone2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\microphoneFull.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notification-bell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\office.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OPTEMOS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phone2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phone21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Quality.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return-parcel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\row.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sad-face.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\salary_settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-07-22 093724 - Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sendLast.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\supplier-file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\supply.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\team_group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-experience.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x-10327.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-items.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warehouse.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pharmaceutical-groups.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Manufacturers.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Active-ingredients.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pharmaceutical-form.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Item-settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Quality1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Units-measurement.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Chronic-varieties.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group-sup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Encoding-supplier-grade.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return-parcel1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cost-setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\location.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cash.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\encodingBox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\megaphone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\computer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settingsControl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\makeupCotrol.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\business-report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Users.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bribe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reminders.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notification.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\laptop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backup-copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nodes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ControlApp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\digital-key.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notification_group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group-chat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\virtual-machine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\log.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\st-patricks-day.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\data-transfer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\material-management.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-basket.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\house.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contract.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delivery-box.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cash-flow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-cash.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-trash.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-add2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-save3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3-invoice.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-receipt-sales.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delivery.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\distribution.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\broken.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\damaged-package.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editing.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return-box.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return_sales.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shipment.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\receipt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\price-offer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\expensive.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\replace.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warehouse_tranfer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warehouse-tr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first-mile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\route.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\moving-home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\moving-home2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventory_ph.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\packing.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\basket.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\USER.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doctor-400.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye_show.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pin-code.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-cart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stock-market.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-printer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-printer3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrows.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2d-settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-question-mark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pop-message.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-send.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-phone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\emoji-smile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3d-true-setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hidden_Eye.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Choose-imagefolder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Account-Tree-taxonomy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Percentage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Medicine_package.png" />
+    <None Include="Resources\Pharmaceutical_strength.png" />
+    <None Include="Resources\fast-delivery.png" />
+    <None Include="Resources\SupplierReport.png" />
+    <None Include="Resources\financial-contract.png" />
+    <None Include="Resources\ai.png" />
+    <None Include="Resources\add_grid.png" />
+    <None Include="Resources\payment_ReceiptVoucher.png" />
+    <None Include="Resources\customer_report.png" />
+    <Content Include="Resources\data-analysics_17079070.png" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="packages\Microsoft.Web.WebView2.1.0.3719.77\build\Microsoft.Web.WebView2.targets" Condition="Exists('packages\Microsoft.Web.WebView2.1.0.3719.77\build\Microsoft.Web.WebView2.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.Web.WebView2.1.0.3719.77\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.Web.WebView2.1.0.3719.77\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+</Project>

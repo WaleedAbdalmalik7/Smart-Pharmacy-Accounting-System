@@ -1,0 +1,670 @@
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\system_optemos.exe.config
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\system_optemos.exe
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\system_optemos.pdb
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Bunifu.Licensing.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Bunifu.Utils.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\RestSharp.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Buffers.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.CodeDom.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Memory.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Text.Json.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.ValueTuple.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\RestSharp.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Buffers.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.CodeDom.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Memory.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Text.Json.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\System.ValueTuple.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.csproj.SuggestedBindingRedirects.cache
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Properties.Resources.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.csproj.GenerateResource.cache
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.csproj.CoreCompileInputs.cache
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.csproj.CopyComplete
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.exe
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.pdb
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.codSupplierGroupe.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ar\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\ar\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.codSupplierGroupe.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\CustomControls.RJControls.RJTextBox.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.column_setup.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.row_encode.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.column_setup.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.row_encode.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\dje-NE\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.dje-NE.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\dje-NE\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.adjusting_the_percentage_increase_insellings.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.adjusting_the_percentage_increase_insellings.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingMoney.coinsCoding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingMoney.coinsCoding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.supplier_incoding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.supplier_incoding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CustomerEncoding.codingCustomer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CustomerEncoding.codingCustomer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.WarehouseEncoding.Warehouse_Coding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.WarehouseEncoding.Warehouse_Coding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugGroupEncoding.Drug_Group_Coding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugGroupEncoding.Drug_Group_Coding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugManufacturers.Drug_Manufacturers.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugManufacturers.Drug_Manufacturers.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EffectiveMaterials.EffectiveMaterials.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EffectiveMaterials.EffectiveMaterials.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemDiscounts.discountsItem.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemDiscounts.discountsItem.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemSettingEncoding.stettingItems.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemSettingEncoding.stettingItems.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.QualityEncoding.Quality_Encoding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.QualityEncoding.Quality_Encoding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BarcodeConfiguration.Barcode_Configuration.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BarcodeConfiguration.Barcode_Configuration.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.UnitsMeasure.unitsMeasure.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.UnitsMeasure.unitsMeasure.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ExpiryPeriodEncoding.Expiry_Period_Encoding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ExpiryPeriodEncoding.Expiry_Period_Encoding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingInventoryFile.Coding_Inventory_File.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingInventoryFile.Coding_Inventory_File.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\aa\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.aa.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\aa\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingDegreesSupplier.coding_degrees_supplier.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingDegreesSupplier.coding_degrees_supplier.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ReasonsForReturn.coding_Cause_theReturn.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ReasonsForReturn.coding_Cause_theReturn.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CountryEncoding.country_coding.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CountryEncoding.country_coding.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BoxEncoding.coding_box.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BoxEncoding.coding_box.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.panelManagement.Management_System.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.panelManagement.Management_System.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.ReportPanel.ReportPanel.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.InventoryOperationsPanel.Inventory_operations_pamel.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.InventoryOperationsPanel.Inventory_operations_pamel.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.ReportPanel.ReportPanel.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.splashView.SplashView.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\WinFormAnimation.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.HomeScreen.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.HomeScreen.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.splashView.SplashView.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.EditPassword.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.EditPassword.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.ControlPanelHome.ControlPanelHomeScreen.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.ControlPanelHome.ControlPanelHomeScreen.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.InventoryCount.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.InventoryCount.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.openingBalancesItems.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.openingBalancesItems.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.InvoicePurchase.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.InvoicePurchase.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder2.invoiceSales.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder2.invoiceSales.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Control_User_Valied.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Control_User_Valied.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.StorOrder.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.StorOrder.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.StorSupplyOrder.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.StorSupplyOrder.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Damaged_items_entry.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Damaged_items_entry.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Expired_Items_Entry_Screen.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Expired_Items_Entry_Screen.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_adjustments.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_adjustments.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.purchase_returns.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.purchase_returns.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.SalesReturns.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.SalesReturns.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\aa-ET\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.aa-ET.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\aa-ET\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\aa-ER\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.aa-ER.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\aa-ER\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.quotation_price_offer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.quotation_price_offer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.cost_adjustment.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.cost_adjustment.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.TransBetweenWerhouse.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.TransBetweenWerhouse.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ar-DJ\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_inward_transfer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_inward_transfer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.ar-DJ.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\ar-DJ\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer_Order.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer_Order.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Branch_Inward_ransfer.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_Composition.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_De_composition_Disassembly.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Branch_Inward_ransfer.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_Composition.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_De_composition_Disassembly.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Settings.Presentation.view.SettingPanel.settingPanel.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Settings.Presentation.view.SettingPanel.settingPanel.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\QRCoder.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\QRCoder.xml
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.OkSave.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.OkSave.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\am-ET\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.am-ET.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\am-ET\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.DeleteForm.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.DeleteForm.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.successfulDeleted.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.successfulDeleted.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.LoginScreen.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.LoginScreen.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Model.No_match.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Model.No_match.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.ForEmtyFeild.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.model.GrantingPermissions.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.ForEmtyFeild.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.model.GrantingPermissions.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.System_Initialization.System_Initialization.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.System_Initialization.System_Initialization.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.Account_tree.Account_tree.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.Account_tree.Account_tree.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.am-ET.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForSearch.Fmr_Search.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForSearch.Fmr_Search.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ar-DZ\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.am-ET.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.ar-DZ.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\ar-DZ\system_optemos.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\EnvDTE.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.Model.report.item_report.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.csproj.AssemblyReference.cache
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Medicine_package.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.Medicine_package.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.am-ET.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder2.Pharmaceutical_strength.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder2.Pharmaceutical_strength.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.Model.report.suplier_report.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.Model.report.suplier_report.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.ItemSearch.ItemSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.ItemSearch.ItemSearch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.unitSearch.unitSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.unitSearch.unitSearch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoicePrinter.invoicePrinter.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder4.Remaining_quantities.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder4.Remaining_quantities.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.aa.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoicePrinter.invoicePrinter.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.supplier.SupplierReport.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.supplier.SupplierReport.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Search.ItemSearch.ItemSearchRE.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Search.ItemSearch.ItemSearchRE.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoiceSearch.SearchInvoice.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Model.Funaction.GetInvoiceData.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.SearchInvoice.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoiceSearch.SearchInvoice.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Model.Funaction.GetInvoiceData.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.SearchInvoice.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.payment_voucher.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.NewFolder1.payment_voucher.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.ar-DZ.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.ItemSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.ItemSearch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.batch.SelectedBatch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.batch.SelectedBatch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.ar-DZ.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.payment_Reciot_voucher.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.payment_Reciot_voucher.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.ar-DZ.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.customer.CustomerReportAcount.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.customer.CustomerReportAcount.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.SearchInvoice.SearchInvoice.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.SearchInvoice.SearchInvoice.ar.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.SalesReturns.SearchCustomerInvoice.customerInvoiceSearch.resources
+C:\Users\Natheer\Desktop\مشروع التخرج مكتبي\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.SalesReturns.SearchCustomerInvoice.customerInvoiceSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\system_optemos.exe.config
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\system_optemos.exe
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\system_optemos.pdb
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ar\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\aa\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\am-ET\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ar-DZ\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\dje-NE\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\aa-ER\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ar-DJ\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\aa-ET\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Bunifu.Licensing.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Bunifu.Utils.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\QRCoder.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\RestSharp.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Buffers.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.CodeDom.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Memory.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Text.Json.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.ValueTuple.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\WinFormAnimation.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\EnvDTE.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\stdole.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.Core.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.WinForms.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Microsoft.Web.WebView2.Wpf.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\QRCoder.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\RestSharp.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Buffers.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.CodeDom.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Memory.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Text.Json.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\System.ValueTuple.xml
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.csproj.AssemblyReference.cache
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.AI.Forms.CreditRiskForm.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.AI.Forms.StockForm.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.DeleteForm.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.ForEmtyFeild.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.OkSave.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.successfulDeleted.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForSearch.Fmr_Search.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\CustomControls.RJControls.RJTextBox.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.Account_tree.Account_tree.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BarcodeConfiguration.Barcode_Configuration.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BoxEncoding.coding_box.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingDegreesSupplier.coding_degrees_supplier.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingInventoryFile.Coding_Inventory_File.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.codSupplierGroupe.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.column_setup.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.row_encode.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CountryEncoding.country_coding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CustomerEncoding.codingCustomer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugGroupEncoding.Drug_Group_Coding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugManufacturers.Drug_Manufacturers.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EffectiveMaterials.EffectiveMaterials.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.adjusting_the_percentage_increase_insellings.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.Model.report.item_report.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingMoney.coinsCoding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.Model.report.suplier_report.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.supplier_incoding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ExpiryPeriodEncoding.Expiry_Period_Encoding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemDiscounts.discountsItem.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemSettingEncoding.stettingItems.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Medicine_package.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder2.Pharmaceutical_strength.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.QualityEncoding.Quality_Encoding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ReasonsForReturn.coding_Cause_theReturn.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.UnitsMeasure.unitsMeasure.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.WarehouseEncoding.Warehouse_Coding.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.ControlPanelHome.ControlPanelHomeScreen.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.HomeScreen.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Branch_Inward_ransfer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.cost_adjustment.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Damaged_items_entry.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Expired_Items_Entry_Screen.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer_Order.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.InventoryCount.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_adjustments.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_inward_transfer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoicePrinter.invoicePrinter.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoiceSearch.SearchInvoice.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.InvoicePurchase.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.ItemSearch.ItemSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.batch.SelectedBatch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.ItemSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.SearchInvoice.SearchInvoice.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Model.Funaction.GetInvoiceData.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder4.Remaining_quantities.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.unitSearch.unitSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder2.invoiceSales.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_Composition.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_De_composition_Disassembly.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.openingBalancesItems.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.SearchInvoice.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Search.ItemSearch.ItemSearchRE.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.purchase_returns.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.quotation_price_offer.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.SalesReturns.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.SalesReturns.SearchCustomerInvoice.customerInvoiceSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.StorOrder.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.StorSupplyOrder.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.TransBetweenWerhouse.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.InventoryOperationsPanel.Inventory_operations_pamel.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.LoginScreen.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.model.GrantingPermissions.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.splashView.SplashView.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.payment_Reciot_voucher.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.payment_voucher.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.customer.CustomerReportAcount.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.supplier.SupplierReport.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.ReportPanel.ReportPanel.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Settings.Presentation.view.SettingPanel.settingPanel.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.System_Initialization.System_Initialization.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Control_User_Valied.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.EditPassword.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Model.No_match.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.panelManagement.Management_System.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Properties.Resources.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.DeleteForm.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.aa.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.falseMessage.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.ForEmtyFeild.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.OkSave.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForAllSave.successfulDeleted.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Core.dailogShow.ForSearch.Fmr_Search.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.Account_tree.Account_tree.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BarcodeConfiguration.Barcode_Configuration.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.BoxEncoding.coding_box.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingDegreesSupplier.coding_degrees_supplier.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodingInventoryFile.Coding_Inventory_File.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.aa.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CodItemChronic.codItemChronic.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.codSupplierGroupe.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.column_setup.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.row_encode.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CountryEncoding.country_coding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.CustomerEncoding.codingCustomer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.am-ET.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DosageEncoding.dosageCoding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugGroupEncoding.Drug_Group_Coding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.DrugManufacturers.Drug_Manufacturers.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EffectiveMaterials.EffectiveMaterials.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.adjusting_the_percentage_increase_insellings.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.am-ET.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.ar-DZ.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.codingItem.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingItems.edite_price.dje-NE.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingMoney.coinsCoding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.Model.report.suplier_report.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.EncodingSupplierFile.supplier_incoding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ExpiryPeriodEncoding.Expiry_Period_Encoding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemDiscounts.discountsItem.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ItemSettingEncoding.stettingItems.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Medicine_package.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder2.Pharmaceutical_strength.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.QualityEncoding.Quality_Encoding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.ReasonsForReturn.coding_Cause_theReturn.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.UnitsMeasure.unitsMeasure.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Encoding.View.dailogForm.WarehouseEncoding.Warehouse_Coding.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.am-ET.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.view.PanelEncoding.EncodingPanel.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.ControlPanelHome.ControlPanelHomeScreen.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Home.Presentation.view.HomeScreen.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Branch_Inward_ransfer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.cost_adjustment.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Damaged_items_entry.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Expired_Items_Entry_Screen.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.aa-ER.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Free_billing_screen.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inter_branch_transfer_Order.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.InventoryCount.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_adjustments.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_inward_transfer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.ar-DJ.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.inventory_outward_transfer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoicePrinter.invoicePrinter.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.InvoiceSearch.SearchInvoice.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.InvoicePurchase.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.ItemSearch.ItemSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.batch.SelectedBatch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.ItemSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.invoiceSales.Search.SearchInvoice.SearchInvoice.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Model.Funaction.GetInvoiceData.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder4.Remaining_quantities.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.InvoicePurchase.unitSearch.unitSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder2.invoiceSales.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_Composition.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.Item_De_composition_Disassembly.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.aa-ET.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.NewOrder.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.openingBalancesItems.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.SearchInvoice.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.purchase_returns.Search.ItemSearch.ItemSearchRE.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.purchase_returns.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.quotation_price_offer.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.SalesReturns.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.SalesReturns.SearchCustomerInvoice.customerInvoiceSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.dailogForm.StorOrder.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.StorSupplyOrder.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.TransBetweenWerhouse.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.InventoryOperations.Presentation.view.InventoryOperationsPanel.Inventory_operations_pamel.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.LoginScreen.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.LoginScreen.model.GrantingPermissions.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.LoginScreen.Presentation.view.splashView.SplashView.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.payment_Reciot_voucher.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.ar-DZ.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_reciptVoucher.CustomerSearch1.CustomerSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.NewFolder1.payment_voucher.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.ar-DZ.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.dailogForm.Payment_voucher.SupplierSearch.SupplierSearch.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.ar-DZ.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.MonyOperation.Presentation.view.MonyOperation.MonyOperationPanel.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.customer.CustomerReportAcount.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.dailogForm.supplier.SupplierReport.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Report.view.ReportPanel.ReportPanel.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.Settings.Presentation.view.SettingPanel.settingPanel.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.System_Initialization.System_Initialization.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Control_User_Valied.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.EditPassword.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.Model.No_match.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.am-ET.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.dailogForm.UserManagement.UserManagement.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.Feature.SystemManagement.view.panelManagement.Management_System.ar.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.csproj.GenerateResource.cache
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.csproj.CoreCompileInputs.cache
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\ar\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\aa\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\am-ET\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\ar-DZ\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\dje-NE\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\aa-ER\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\ar-DJ\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\aa-ET\system_optemos.resources.dll
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_o.40CB3810.Up2Date
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.exe
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.pdb
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.exe.config
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.AI.Forms.EDAForm.resources
+C:\Users\WaleedAbdAlmalik\Desktop\نسخة نذير مشروع التخرج\system_optemos\obj\Debug\system_optemos.AI.Forms.ExpiryForm.resources

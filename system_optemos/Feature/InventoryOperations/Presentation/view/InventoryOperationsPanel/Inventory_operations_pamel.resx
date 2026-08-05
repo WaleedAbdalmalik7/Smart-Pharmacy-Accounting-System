@@ -1,0 +1,1026 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="ControlBoxPanel.BorderColor" type="System.Drawing.Color, System.Drawing">
+    <value>ControlDark</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ControlBoxPanel.BorderRadius" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="ControlBoxPanel.BorderWidth" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="ControlBoxPanel.ContainerColor" type="System.Drawing.Color, System.Drawing">
+    <value>Control</value>
+  </data>
+  <data name="tableLayoutPanel1.ColumnCount" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>513, 6</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>213, 30</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Inventory Operations Screen</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>tableLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tableLayoutPanel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="tableLayoutPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="tableLayoutPanel1.RowCount" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="tableLayoutPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1240, 43</value>
+  </data>
+  <data name="tableLayoutPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;tableLayoutPanel1.Name" xml:space="preserve">
+    <value>tableLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;tableLayoutPanel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tableLayoutPanel1.Parent" xml:space="preserve">
+    <value>ControlBoxPanel</value>
+  </data>
+  <data name="&gt;&gt;tableLayoutPanel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="tableLayoutPanel1.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="label1" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,50" /&gt;&lt;Rows Styles="Percent,50" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="ControlBoxPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="ControlBoxPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ControlBoxPanel.ShadowColor" type="System.Drawing.Color, System.Drawing">
+    <value>100, 0, 0, 0</value>
+  </data>
+  <data name="ControlBoxPanel.ShadowOffset" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ControlBoxPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1240, 43</value>
+  </data>
+  <data name="ControlBoxPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;ControlBoxPanel.Name" xml:space="preserve">
+    <value>ControlBoxPanel</value>
+  </data>
+  <data name="&gt;&gt;ControlBoxPanel.Type" xml:space="preserve">
+    <value>CustomControls.Container3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;ControlBoxPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;ControlBoxPanel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnOpening_balances_items.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnOpening_balances_items.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 10</value>
+  </data>
+  <data name="btnOpening_balances_items.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnOpening_balances_items.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnOpening_balances_items.TabIndex" type="System.Int32, mscorlib">
+    <value>109</value>
+  </data>
+  <data name="btnOpening_balances_items.Text" xml:space="preserve">
+    <value>Opening balances of items</value>
+  </data>
+  <data name="&gt;&gt;btnOpening_balances_items.Name" xml:space="preserve">
+    <value>btnOpening_balances_items</value>
+  </data>
+  <data name="&gt;&gt;btnOpening_balances_items.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnOpening_balances_items.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnOpening_balances_items.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnPurchase_Invoices.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnPurchase_Invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>186, 10</value>
+  </data>
+  <data name="btnPurchase_Invoices.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnPurchase_Invoices.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnPurchase_Invoices.TabIndex" type="System.Int32, mscorlib">
+    <value>110</value>
+  </data>
+  <data name="btnPurchase_Invoices.Text" xml:space="preserve">
+    <value>Purchase invoices</value>
+  </data>
+  <data name="&gt;&gt;btnPurchase_Invoices.Name" xml:space="preserve">
+    <value>btnPurchase_Invoices</value>
+  </data>
+  <data name="&gt;&gt;btnPurchase_Invoices.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPurchase_Invoices.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnPurchase_Invoices.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnSales_Invoices.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnSales_Invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>362, 10</value>
+  </data>
+  <data name="btnSales_Invoices.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnSales_Invoices.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnSales_Invoices.TabIndex" type="System.Int32, mscorlib">
+    <value>111</value>
+  </data>
+  <data name="btnSales_Invoices.Text" xml:space="preserve">
+    <value>Sales Invoices</value>
+  </data>
+  <data name="&gt;&gt;btnSales_Invoices.Name" xml:space="preserve">
+    <value>btnSales_Invoices</value>
+  </data>
+  <data name="&gt;&gt;btnSales_Invoices.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnSales_Invoices.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnSales_Invoices.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>538, 10</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.TabIndex" type="System.Int32, mscorlib">
+    <value>112</value>
+  </data>
+  <data name="btnWarehouse_exchange_order.Text" xml:space="preserve">
+    <value>Warehouse exchange order</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_exchange_order.Name" xml:space="preserve">
+    <value>btnWarehouse_exchange_order</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_exchange_order.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_exchange_order.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_exchange_order.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>714, 10</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnWarehouse_supply_order.TabIndex" type="System.Int32, mscorlib">
+    <value>113</value>
+  </data>
+  <data name="btnWarehouse_supply_order.Text" xml:space="preserve">
+    <value>Warehouse supply order</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_supply_order.Name" xml:space="preserve">
+    <value>btnWarehouse_supply_order</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_supply_order.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_supply_order.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_supply_order.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btndamaged_goods.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btndamaged_goods.Location" type="System.Drawing.Point, System.Drawing">
+    <value>890, 10</value>
+  </data>
+  <data name="btndamaged_goods.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btndamaged_goods.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btndamaged_goods.TabIndex" type="System.Int32, mscorlib">
+    <value>114</value>
+  </data>
+  <data name="btndamaged_goods.Text" xml:space="preserve">
+    <value>Warehouse order damaged goods</value>
+  </data>
+  <data name="&gt;&gt;btndamaged_goods.Name" xml:space="preserve">
+    <value>btndamaged_goods</value>
+  </data>
+  <data name="&gt;&gt;btndamaged_goods.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btndamaged_goods.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btndamaged_goods.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="btnWarehouse_order.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnWarehouse_order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1066, 10</value>
+  </data>
+  <data name="btnWarehouse_order.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnWarehouse_order.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnWarehouse_order.TabIndex" type="System.Int32, mscorlib">
+    <value>115</value>
+  </data>
+  <data name="btnWarehouse_order.Text" xml:space="preserve">
+    <value>Warehouse order expired goods</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_order.Name" xml:space="preserve">
+    <value>btnWarehouse_order</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_order.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_order.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnWarehouse_order.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="btnInventory_adjustments.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnInventory_adjustments.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 159</value>
+  </data>
+  <data name="btnInventory_adjustments.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnInventory_adjustments.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnInventory_adjustments.TabIndex" type="System.Int32, mscorlib">
+    <value>116</value>
+  </data>
+  <data name="btnInventory_adjustments.Text" xml:space="preserve">
+    <value>Inventory adjustments</value>
+  </data>
+  <data name="&gt;&gt;btnInventory_adjustments.Name" xml:space="preserve">
+    <value>btnInventory_adjustments</value>
+  </data>
+  <data name="&gt;&gt;btnInventory_adjustments.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnInventory_adjustments.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnInventory_adjustments.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="btnReturn_purchases.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnReturn_purchases.Location" type="System.Drawing.Point, System.Drawing">
+    <value>186, 159</value>
+  </data>
+  <data name="btnReturn_purchases.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnReturn_purchases.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnReturn_purchases.TabIndex" type="System.Int32, mscorlib">
+    <value>117</value>
+  </data>
+  <data name="btnReturn_purchases.Text" xml:space="preserve">
+    <value>Return purchases</value>
+  </data>
+  <data name="&gt;&gt;btnReturn_purchases.Name" xml:space="preserve">
+    <value>btnReturn_purchases</value>
+  </data>
+  <data name="&gt;&gt;btnReturn_purchases.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnReturn_purchases.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnReturn_purchases.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="btnSales_return.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnSales_return.Location" type="System.Drawing.Point, System.Drawing">
+    <value>362, 159</value>
+  </data>
+  <data name="btnSales_return.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnSales_return.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnSales_return.TabIndex" type="System.Int32, mscorlib">
+    <value>118</value>
+  </data>
+  <data name="btnSales_return.Text" xml:space="preserve">
+    <value>Sales return</value>
+  </data>
+  <data name="&gt;&gt;btnSales_return.Name" xml:space="preserve">
+    <value>btnSales_return</value>
+  </data>
+  <data name="&gt;&gt;btnSales_return.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnSales_return.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnSales_return.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="btnRegister_Order.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnRegister_Order.Location" type="System.Drawing.Point, System.Drawing">
+    <value>538, 159</value>
+  </data>
+  <data name="btnRegister_Order.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnRegister_Order.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnRegister_Order.TabIndex" type="System.Int32, mscorlib">
+    <value>119</value>
+  </data>
+  <data name="btnRegister_Order.Text" xml:space="preserve">
+    <value>Register Order</value>
+  </data>
+  <data name="&gt;&gt;btnRegister_Order.Name" xml:space="preserve">
+    <value>btnRegister_Order</value>
+  </data>
+  <data name="&gt;&gt;btnRegister_Order.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnRegister_Order.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnRegister_Order.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="btnFree_invoices.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnFree_invoices.Location" type="System.Drawing.Point, System.Drawing">
+    <value>714, 159</value>
+  </data>
+  <data name="btnFree_invoices.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnFree_invoices.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnFree_invoices.TabIndex" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="btnFree_invoices.Text" xml:space="preserve">
+    <value>Free invoices</value>
+  </data>
+  <data name="&gt;&gt;btnFree_invoices.Name" xml:space="preserve">
+    <value>btnFree_invoices</value>
+  </data>
+  <data name="&gt;&gt;btnFree_invoices.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnFree_invoices.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnFree_invoices.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="btnMake_price_offers.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnMake_price_offers.Location" type="System.Drawing.Point, System.Drawing">
+    <value>890, 159</value>
+  </data>
+  <data name="btnMake_price_offers.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnMake_price_offers.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnMake_price_offers.TabIndex" type="System.Int32, mscorlib">
+    <value>121</value>
+  </data>
+  <data name="btnMake_price_offers.Text" xml:space="preserve">
+    <value>Make price offers</value>
+  </data>
+  <data name="&gt;&gt;btnMake_price_offers.Name" xml:space="preserve">
+    <value>btnMake_price_offers</value>
+  </data>
+  <data name="&gt;&gt;btnMake_price_offers.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnMake_price_offers.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnMake_price_offers.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="btnCost_settlement.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnCost_settlement.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1066, 159</value>
+  </data>
+  <data name="btnCost_settlement.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnCost_settlement.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnCost_settlement.TabIndex" type="System.Int32, mscorlib">
+    <value>122</value>
+  </data>
+  <data name="btnCost_settlement.Text" xml:space="preserve">
+    <value>Cost settlement for warehouses</value>
+  </data>
+  <data name="&gt;&gt;btnCost_settlement.Name" xml:space="preserve">
+    <value>btnCost_settlement</value>
+  </data>
+  <data name="&gt;&gt;btnCost_settlement.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnCost_settlement.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnCost_settlement.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="btnTransfer_between_stores.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnTransfer_between_stores.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 308</value>
+  </data>
+  <data name="btnTransfer_between_stores.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnTransfer_between_stores.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnTransfer_between_stores.TabIndex" type="System.Int32, mscorlib">
+    <value>123</value>
+  </data>
+  <data name="btnTransfer_between_stores.Text" xml:space="preserve">
+    <value>Transfer between stores</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_stores.Name" xml:space="preserve">
+    <value>btnTransfer_between_stores</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_stores.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_stores.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_stores.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>186, 308</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.TabIndex" type="System.Int32, mscorlib">
+    <value>124</value>
+  </data>
+  <data name="btnTransfer_to_anther_Warehouse.Text" xml:space="preserve">
+    <value>Transfer to anther Warehouse</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_anther_Warehouse.Name" xml:space="preserve">
+    <value>btnTransfer_to_anther_Warehouse</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_anther_Warehouse.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_anther_Warehouse.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_anther_Warehouse.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>362, 308</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.TabIndex" type="System.Int32, mscorlib">
+    <value>125</value>
+  </data>
+  <data name="btnTransfer_to_incoming_Warehouse.Text" xml:space="preserve">
+    <value>Transfer to incoming Warehouse</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_incoming_Warehouse.Name" xml:space="preserve">
+    <value>btnTransfer_to_incoming_Warehouse</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_incoming_Warehouse.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_incoming_Warehouse.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_to_incoming_Warehouse.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="btnTransfer_between_branches.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnTransfer_between_branches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>538, 308</value>
+  </data>
+  <data name="btnTransfer_between_branches.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnTransfer_between_branches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnTransfer_between_branches.TabIndex" type="System.Int32, mscorlib">
+    <value>126</value>
+  </data>
+  <data name="btnTransfer_between_branches.Text" xml:space="preserve">
+    <value>Transfer between branches</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_branches.Name" xml:space="preserve">
+    <value>btnTransfer_between_branches</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_branches.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_branches.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_between_branches.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>714, 308</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.TabIndex" type="System.Int32, mscorlib">
+    <value>127</value>
+  </data>
+  <data name="btnTransfer_order_between_branches.Text" xml:space="preserve">
+    <value>Transfer order between branches</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_order_between_branches.Name" xml:space="preserve">
+    <value>btnTransfer_order_between_branches</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_order_between_branches.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_order_between_branches.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnTransfer_order_between_branches.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>890, 308</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.TabIndex" type="System.Int32, mscorlib">
+    <value>128</value>
+  </data>
+  <data name="btnIncoming_transfer_to_branch.Text" xml:space="preserve">
+    <value>Incoming transfer to branch</value>
+  </data>
+  <data name="&gt;&gt;btnIncoming_transfer_to_branch.Name" xml:space="preserve">
+    <value>btnIncoming_transfer_to_branch</value>
+  </data>
+  <data name="&gt;&gt;btnIncoming_transfer_to_branch.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnIncoming_transfer_to_branch.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnIncoming_transfer_to_branch.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1066, 308</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.TabIndex" type="System.Int32, mscorlib">
+    <value>129</value>
+  </data>
+  <data name="btnanther_transfer_to_branch.Text" xml:space="preserve">
+    <value>anther transfer to branch</value>
+  </data>
+  <data name="&gt;&gt;btnanther_transfer_to_branch.Name" xml:space="preserve">
+    <value>btnanther_transfer_to_branch</value>
+  </data>
+  <data name="&gt;&gt;btnanther_transfer_to_branch.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnanther_transfer_to_branch.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnanther_transfer_to_branch.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="btnPhysical_inventory.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnPhysical_inventory.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 457</value>
+  </data>
+  <data name="btnPhysical_inventory.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnPhysical_inventory.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnPhysical_inventory.TabIndex" type="System.Int32, mscorlib">
+    <value>130</value>
+  </data>
+  <data name="btnPhysical_inventory.Text" xml:space="preserve">
+    <value>Physical inventory</value>
+  </data>
+  <data name="&gt;&gt;btnPhysical_inventory.Name" xml:space="preserve">
+    <value>btnPhysical_inventory</value>
+  </data>
+  <data name="&gt;&gt;btnPhysical_inventory.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPhysical_inventory.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnPhysical_inventory.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="btnInstallation_of_items.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnInstallation_of_items.Location" type="System.Drawing.Point, System.Drawing">
+    <value>186, 457</value>
+  </data>
+  <data name="btnInstallation_of_items.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnInstallation_of_items.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnInstallation_of_items.TabIndex" type="System.Int32, mscorlib">
+    <value>131</value>
+  </data>
+  <data name="btnInstallation_of_items.Text" xml:space="preserve">
+    <value>Installation of items</value>
+  </data>
+  <data name="&gt;&gt;btnInstallation_of_items.Name" xml:space="preserve">
+    <value>btnInstallation_of_items</value>
+  </data>
+  <data name="&gt;&gt;btnInstallation_of_items.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnInstallation_of_items.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnInstallation_of_items.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="btnUninstall_item.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnUninstall_item.Location" type="System.Drawing.Point, System.Drawing">
+    <value>362, 457</value>
+  </data>
+  <data name="btnUninstall_item.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnUninstall_item.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnUninstall_item.TabIndex" type="System.Int32, mscorlib">
+    <value>132</value>
+  </data>
+  <data name="btnUninstall_item.Text" xml:space="preserve">
+    <value>Uninstall item</value>
+  </data>
+  <data name="&gt;&gt;btnUninstall_item.Name" xml:space="preserve">
+    <value>btnUninstall_item</value>
+  </data>
+  <data name="&gt;&gt;btnUninstall_item.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnUninstall_item.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnUninstall_item.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cairo, 12pt, style=Bold</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Location" type="System.Drawing.Point, System.Drawing">
+    <value>538, 457</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Size" type="System.Drawing.Size, System.Drawing">
+    <value>156, 129</value>
+  </data>
+  <data name="btnFreezing_specifications_product.TabIndex" type="System.Int32, mscorlib">
+    <value>133</value>
+  </data>
+  <data name="btnFreezing_specifications_product.Text" xml:space="preserve">
+    <value>Freezing specifications product</value>
+  </data>
+  <data name="&gt;&gt;btnFreezing_specifications_product.Name" xml:space="preserve">
+    <value>btnFreezing_specifications_product</value>
+  </data>
+  <data name="&gt;&gt;btnFreezing_specifications_product.Type" xml:space="preserve">
+    <value>CustomControls.Button3d, system_optemos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnFreezing_specifications_product.Parent" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;btnFreezing_specifications_product.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="flowLayoutPanel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="flowLayoutPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 43</value>
+  </data>
+  <data name="flowLayoutPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1240, 691</value>
+  </data>
+  <data name="flowLayoutPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Name" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1240, 734</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Inventory_operations_pamel</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Inventory_operations_pamel</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

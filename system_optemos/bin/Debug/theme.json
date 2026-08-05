@@ -1,0 +1,68 @@
+{
+  "LightTheme": {
+    "EdgPanel": {
+      "R": 245,
+      "G": 246,
+      "B": 251
+    },
+    "ForAllControlPanel": {
+      "R": 255,
+      "G": 255,
+      "B": 255
+    },
+    "BackgroundColor": {
+      "R": 255,
+      "G": 255,
+      "B": 255
+    },
+    "TextColor": {
+      "R": 6,
+      "G": 0,
+      "B": 139
+    },
+    "SadowColor": {
+      "R": 6,
+      "G": 0,
+      "B": 139
+    },
+     "ButtonColor": {
+      "R": 253,
+      "G": 253,
+      "B": 253
+    }
+  },
+  "DarkTheme": {
+    "EdgPanel": {
+      "R": 75,
+      "G": 75,
+      "B": 75
+    },
+    "ForAllControlPanel": {
+      "R": 45,
+      "G": 45,
+      "B": 45
+    },
+    "BackgroundColor": {
+      "R": 18,
+      "G": 18,
+      "B": 18
+    },
+    "TextColor": {
+      "R": 255,
+      "G": 255,
+      "B": 255
+    },
+    "SadowColor": {
+      "R": 75,
+      "G": 75,
+      "B": 75
+    },
+      "ButtonColor": {
+      "R": 60,
+      "G": 60,
+      "B": 60
+    }
+    
+  }
+
+}
